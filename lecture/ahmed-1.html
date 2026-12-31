@@ -45,6 +45,7 @@
     </p>
     <div class="lec-actions">
       <button class="btn done-toggle" data-lec="ahmed-1">Mark as done</button>
+      <a class="btn ghost" href="#watch">Watch</a>
       <a class="btn ghost" href="#slides">Jump to slides</a>
       <span class="lec-progress" data-for="ahmed-1"><span class="bar"><span class="fill"></span></span><span class="lec-progress-txt">not started</span></span>
     </div>
@@ -55,6 +56,14 @@
 <img src="../assets/slides/ahmed/p13.jpg" alt="Slide 13" decoding="async">
 <img src="../assets/slides/ahmed/p17.jpg" alt="Slide 17" decoding="async">
 </div></div></div>
+<div class="wrap narrow"><section id="watch" class="sec">
+<p class="sec-label"><span>▶</span> Watch</p>
+<p class="sec-note">Narrated walkthrough of this lecture, 3 parts. The slides advance with the voice.</p>
+<div class="videos">
+<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/ahmed-1-part1.mp4"></video><figcaption><b>Part 1</b> · Units, prefixes and dimensional analysis</figcaption></figure>
+<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/ahmed-1-part2.mp4"></video><figcaption><b>Part 2</b> · Vectors: coordinates, components, unit vectors</figcaption></figure>
+<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/ahmed-1-part3.mp4"></video><figcaption><b>Part 3</b> · Adding vectors and the dot product</figcaption></figure>
+</div></section></div>
 <div class="wrap narrow">
 <section id="walkthrough" class="sec">
 <p class="sec-label"><span>01</span> Walkthrough</p>
@@ -71,15 +80,15 @@
 <section id="formulas" class="sec">
 <p class="sec-label"><span>02</span> Formulas in this lecture</p>
 <div class="fgrid">
-<div class="fcard" id="f-cartesian-to-polar-12"><div class="fcard-top"><h4>Cartesian to polar</h4><a class="src" href="#p12">p.12</a></div><div class="fcard-eq"><span class="tex-display" data-tex="x = r\cos\theta,\qquad y = r\sin\theta"></span></div><p class="fcard-note">The same point written as (x, y) or as (r, θ); θ is measured from the +x axis.</p></div>
-<div class="fcard" id="f-polar-to-cartesian-12"><div class="fcard-top"><h4>Polar to Cartesian</h4><a class="src" href="#p12">p.12</a></div><div class="fcard-eq"><span class="tex-display" data-tex="r = \sqrt{x^2 + y^2},\qquad \theta = \tan^{-1}\!\left(\frac{y}{x}\right)"></span></div><p class="fcard-note">A calculator only returns −90° to 90°, so check which quadrant the point is in.</p></div>
-<div class="fcard" id="f-vector-components-13"><div class="fcard-top"><h4>Vector components</h4><a class="src" href="#p13">p.13</a></div><div class="fcard-eq"><span class="tex-display" data-tex="A_x = A\cos\theta,\qquad A_y = A\sin\theta"></span></div><p class="fcard-note">With unit vectors the vector is written A = Aₓ î + A_y ĵ.</p></div>
-<div class="fcard" id="f-magnitude-and-direction-13"><div class="fcard-top"><h4>Magnitude and direction</h4><a class="src" href="#p13">p.13</a></div><div class="fcard-eq"><span class="tex-display" data-tex="A = \sqrt{A_x^2 + A_y^2},\qquad \theta = \tan^{-1}\!\left(\frac{A_y}{A_x}\right)"></span></div><p class="fcard-note">Rebuilds a vector after its components have been added.</p></div>
-<div class="fcard" id="f-vector-addition-by-components-15"><div class="fcard-top"><h4>Vector addition by components</h4><a class="src" href="#p15">p.15</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\vec{A} \pm \vec{B} = (A_x \pm B_x)\,\hat{\imath} + (A_y \pm B_y)\,\hat{\jmath}"></span></div><p class="fcard-note">Add matching components; the graphical method puts the tail of one vector at the head of the other.</p></div>
-<div class="fcard" id="f-scalar-dot-product-19"><div class="fcard-top"><h4>Scalar (dot) product</h4><a class="src" href="#p19">p.19</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\vec{A}\cdot\vec{B} = AB\cos\varphi"></span></div><p class="fcard-note">φ is the angle between the vectors with tails together. The result is a number, not a vector: +AB at 0°, 0 at 90°, −AB at 180°.</p></div>
-<div class="fcard" id="f-dot-product-by-components-19"><div class="fcard-top"><h4>Dot product by components</h4><a class="src" href="#p19">p.19</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\vec{A}\cdot\vec{B} = A_xB_x + A_yB_y + A_zB_z"></span></div><p class="fcard-note">Because î·î = ĵ·ĵ = k̂·k̂ = 1 and î·ĵ = ĵ·k̂ = k̂·î = 0.</p></div>
-<div class="fcard" id="f-work-by-a-constant-force-20"><div class="fcard-top"><h4>Work by a constant force</h4><a class="src" href="#p20">p.20</a></div><div class="fcard-eq"><span class="tex-display" data-tex="W = \vec{F}\cdot\vec{d}"></span></div><p class="fcard-note">Example 1.7: F = (10î + 5ĵ) N over d = 3.0î m gives W = 30 J — the y-component does no work along x.</p></div>
-<div class="fcard" id="f-newton-s-law-of-gravitation-23"><div class="fcard-top"><h4>Newton&#x27;s law of gravitation</h4><a class="src" href="#p23">p.23</a></div><div class="fcard-eq"><span class="tex-display" data-tex="F = G\,\frac{Mm}{r^2}"></span></div><p class="fcard-note">Homework problem 1: find the SI base units of G. Answer m³ kg⁻¹ s⁻².</p></div>
+<div class="fcard" id="f-ahmed-1-12-cartesian-to-polar"><div class="fcard-top"><h4>Cartesian to polar</h4><a class="src" href="#p12">p.12</a></div><div class="fcard-eq"><span class="tex-display" data-tex="x = r\cos\theta,\qquad y = r\sin\theta"></span></div><p class="fcard-note">The same point written as (x, y) or as (r, θ); θ is measured from the +x axis.</p></div>
+<div class="fcard" id="f-ahmed-1-12-polar-to-cartesian"><div class="fcard-top"><h4>Polar to Cartesian</h4><a class="src" href="#p12">p.12</a></div><div class="fcard-eq"><span class="tex-display" data-tex="r = \sqrt{x^2 + y^2},\qquad \theta = \tan^{-1}\!\left(\frac{y}{x}\right)"></span></div><p class="fcard-note">A calculator only returns −90° to 90°, so check which quadrant the point is in.</p></div>
+<div class="fcard" id="f-ahmed-1-13-vector-components"><div class="fcard-top"><h4>Vector components</h4><a class="src" href="#p13">p.13</a></div><div class="fcard-eq"><span class="tex-display" data-tex="A_x = A\cos\theta,\qquad A_y = A\sin\theta"></span></div><p class="fcard-note">With unit vectors the vector is written A = Aₓ î + A_y ĵ.</p></div>
+<div class="fcard" id="f-ahmed-1-13-magnitude-and-dire"><div class="fcard-top"><h4>Magnitude and direction</h4><a class="src" href="#p13">p.13</a></div><div class="fcard-eq"><span class="tex-display" data-tex="A = \sqrt{A_x^2 + A_y^2},\qquad \theta = \tan^{-1}\!\left(\frac{A_y}{A_x}\right)"></span></div><p class="fcard-note">Rebuilds a vector after its components have been added.</p></div>
+<div class="fcard" id="f-ahmed-1-15-vector-addition-by"><div class="fcard-top"><h4>Vector addition by components</h4><a class="src" href="#p15">p.15</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\vec{A} \pm \vec{B} = (A_x \pm B_x)\,\hat{\imath} + (A_y \pm B_y)\,\hat{\jmath}"></span></div><p class="fcard-note">Add matching components; the graphical method puts the tail of one vector at the head of the other.</p></div>
+<div class="fcard" id="f-ahmed-1-19-scalar-dot-product"><div class="fcard-top"><h4>Scalar (dot) product</h4><a class="src" href="#p19">p.19</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\vec{A}\cdot\vec{B} = AB\cos\varphi"></span></div><p class="fcard-note">φ is the angle between the vectors with tails together. The result is a number, not a vector: +AB at 0°, 0 at 90°, −AB at 180°.</p></div>
+<div class="fcard" id="f-ahmed-1-19-dot-product-by-com"><div class="fcard-top"><h4>Dot product by components</h4><a class="src" href="#p19">p.19</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\vec{A}\cdot\vec{B} = A_xB_x + A_yB_y + A_zB_z"></span></div><p class="fcard-note">Because î·î = ĵ·ĵ = k̂·k̂ = 1 and î·ĵ = ĵ·k̂ = k̂·î = 0.</p></div>
+<div class="fcard" id="f-ahmed-1-20-work-by-a-constant"><div class="fcard-top"><h4>Work by a constant force</h4><a class="src" href="#p20">p.20</a></div><div class="fcard-eq"><span class="tex-display" data-tex="W = \vec{F}\cdot\vec{d}"></span></div><p class="fcard-note">Example 1.7: F = (10î + 5ĵ) N over d = 3.0î m gives W = 30 J — the y-component does no work along x.</p></div>
+<div class="fcard" id="f-ahmed-1-23-newton-s-law-of-gr"><div class="fcard-top"><h4>Newton&#x27;s law of gravitation</h4><a class="src" href="#p23">p.23</a></div><div class="fcard-eq"><span class="tex-display" data-tex="F = G\,\frac{Mm}{r^2}"></span></div><p class="fcard-note">Homework problem 1: find the SI base units of G. Answer m³ kg⁻¹ s⁻².</p></div>
 </div></section>
 <section id="questions" class="sec">
 <p class="sec-label"><span>03</span> Practice</p>

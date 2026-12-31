@@ -322,3 +322,10 @@ mark{background:var(--gold-soft);color:var(--ink);padding:0 2px;border-radius:3p
   .flashes{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
   .flash{height:170px}
 }
+
+/* video */
+.videos{display:grid;gap:18px}
+.vcard{margin:0;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;background:var(--paper-2);box-shadow:var(--shadow)}
+.vcard video{width:100%;display:block;background:#000;aspect-ratio:16/9}
+.vcard figcaption{padding:10px 14px;font-size:13px;color:var(--muted)}
+.vcard figcaption b{color:var(--ink);font-weight:600}
