@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lecture 4 · Work, Energy, Power &amp; Momentum — PHY 101</title>
+<meta name="description" content="Work, Energy, Power &amp; Momentum (General Physics I, Dr Ahmed Kamel). 43 slides as searchable text, with formulas, questions and flashcards.">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-page="Lecture 4 · Work, Energy, Power &amp; Momentum — PHY 101">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark">PHY</span><span class="brand-num">101</span></a>
+    <nav class="topnav">
+      <a href="../index.html" class="on">Lectures</a>
+      <a href="../formulas.html">Formulas</a>
+      <a href="../flashcards.html">Flashcards</a>
+      <a href="../search.html">Search</a>
+    </nav>
+    <button class="iconbtn searchbtn" data-goto="../search.html" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="lecture">
+<div class="lec-head">
+  <div class="wrap narrow">
+    <p class="kicker"><a href="../index.html#ahmed">General Physics I</a> · Dr Ahmed Kamel</p>
+    <h1>Work, Energy, Power &amp; Momentum</h1>
+    <p class="lec-meta">
+      <span class="pill">Lecture 4</span>
+      <span class="dot">·</span> <span>43 slides</span>
+      <span class="dot">·</span> <span>PDF pp. 91–133</span>
+      <span class="dot">·</span> <span>15 formulas</span>
+      <span class="dot">·</span> <span>8 questions</span>
+      <span class="dot">·</span> <span>12 cards</span>
+    </p>
+    <div class="lec-actions">
+      <button class="btn done-toggle" data-lec="ahmed-4">Mark as done</button>
+      <a class="btn ghost" href="#slides">Jump to slides</a>
+      <span class="lec-progress" data-for="ahmed-4"><span class="bar"><span class="fill"></span></span><span class="lec-progress-txt">not started</span></span>
+    </div>
+  </div>
+</div>
+<div class="wrap"><div class="lec-banner"><div class="ban-imgs">
+<img src="../assets/slides/ahmed/p97.jpg" alt="Slide 97" decoding="async">
+<img src="../assets/slides/ahmed/p110.jpg" alt="Slide 110" decoding="async">
+<img src="../assets/slides/ahmed/p124.jpg" alt="Slide 124" decoding="async">
+</div></div></div>
+<div class="wrap narrow">
+<section id="walkthrough" class="sec">
+<p class="sec-label"><span>01</span> Walkthrough</p>
+<div class="prose">
+<p>The title slide asks a question that sounds like a trick: why does holding a heavy bag do no work? The lecture answers it by defining work precisely. Work is energy transferred to the motion of an object by a force, W = F d cos θ, where θ is the angle between the force and the displacement. Only the component of force along the displacement does work. Holding a bag still means zero displacement, so the work is zero however tired your arm is — the effort is real, but it is not mechanical work.</p>
+<p>That single formula carries three signs. Work is positive when the force helps the motion, as when you pull a trolley in the direction it travels. It is negative when the force opposes the motion, as with friction or braking. It is zero when the force is perpendicular to the motion, or when there is no displacement at all. The centrifuge slide makes the perpendicular case concrete: a rotor spinning a sample in a circle at constant speed does zero work on it, because the inward centripetal force is perpendicular to the motion at every instant. Units follow from the definition: N·m = J = kg m²/s².</p>
+<p>Work is useful because of what it does to energy. The work–energy theorem says the net work done on a system equals the change in its kinetic energy, W_net = K_f − K_i with K = ½mv². This is the shortcut the lecture promised in the roadmap: you can go from force straight to speed without ever solving the kinematics. Example 4.2 does it both ways for a 6.0 kg cart pulled 3.0 m by 12 N — 36 J of work, so v_f = √(2W/m) = 3.5 m/s. The v² in kinetic energy is not a detail: the slide points out that a fall at twice the speed carries four times the energy to be absorbed by tissue and bone, which is the physical reason small increases in impact speed produce disproportionately severe injuries.</p>
+<p>When the force varies, the sum becomes an integral: W = ∫Fₓ dx, which is the area under the force–position graph. Example 4.5 reads that area off a graph in two pieces, 20 J plus 5.0 J, for 25 J. The lecture&#x27;s aside here is one of the better ones in the deck: optical tweezers and atomic force microscopy pull a single DNA strand or unfold a single protein while recording force against extension, and the area under that curve is literally the mechanical work needed to unfold the molecule. The same idea, at the nanometre scale.</p>
+<p>Potential energy is the second kind of energy bookkeeping. Gravitational potential energy is U_g = mgy, and the reason it can be written that way is that the work done by gravity depends only on the change in height — on the start and end points, never on the path taken. The spring version comes from integrating Hooke&#x27;s law: U_s = ½kx², and the work done by the spring between two positions is ½kx_i² − ½kx_f². Example 4.8 measures a spring constant from a hanging mass — 2.0 cm of stretch under 0.55 kg gives k = 2.7 × 10² N/m — and then checks the work both by the spring and by the weight.</p>
+<p>Forces that behave this way are called conservative: gravity and springs, where the work is path-independent and fully reversible, and where the work around any closed loop is zero. Friction and drag are not conservative — their work depends on the path and turns into heat. That distinction is exactly what the conservation rule is built on. If only conservative forces act, K_i + U_i = K_f + U_f, so the total mechanical energy E = K + U stays constant. If friction or drag also act, the lost energy has to be tracked explicitly: K_i + U_i + W_nc = K_f + U_f.</p>
+<p>Power is how fast that work gets done. Two processes can involve identical total work and feel completely different because they take different times, so P = W/t, and for a constant force P = F·v. The units are watts, 1 W = 1 J/s, with the clinical notes that resting metabolic output is roughly 80–100 W, average cardiac power is about 1 W, and a trained muscle can briefly exceed 1000 W. Example 4.10 puts numbers on it: a 60.0 kg student climbing 12.0 m in 20.0 s does 7060 J of work, an average of 353 W — about four times a resting metabolism.</p>
+<p>The last third of the lecture introduces a second way to measure motion, because momentum is conserved in every isolated interaction even when kinetic energy is not. Momentum is p = mv, a vector, and kinetic energy can be written in terms of it as K = p²/2m — the same motion described two ways. Newton&#x27;s second law rewritten as ΣF = dp/dt says the net force is the rate of change of momentum, which is the form that still works when mass changes.</p>
+<p>That rewrite gives impulse. Example 4.11 is the one to remember: a 50 g vial striking a hand at 4.0 m/s must lose 0.20 kg·m/s of momentum whether it is caught gently or stopped dead, but over 0.20 s that is 1.0 N and over 0.020 s it is 10 N. Same momentum change, ten times the force, purely because the stopping time was ten times shorter. That is the whole physics of airbags, crash barriers and cushioned gloves.</p>
+<p>In an isolated system the total momentum does not change, Δp_tot = 0, and the lecture notes how little that requires: nothing about the forces being conservative, constant, or even known — only that they are internal to the system. Collisions then split into cases. Elastic collisions conserve both momentum and kinetic energy, which gives the extra relation v₁ᵢ − v₂ᵢ = −(v₁f − v₂f). Inelastic collisions conserve momentum only. Perfectly inelastic collisions are the extreme where the objects stick together, and the result is v_f = (m₁v₁ᵢ + m₂v₂ᵢ)/(m₁ + m₂). Example 4.12 fires a 10 g probe at 50 m/s into a 90 g gel block and gets 5.0 m/s, with about 90% of the kinetic energy converted to heat and deformation while momentum is exactly conserved. The two car examples show the same formula with the masses swapped — 6.67 m/s one way, 13.3 m/s the other — and the archer on frictionless ice recoils at 4.25 cm/s in the opposite direction to a 0.030 kg arrow fired at 85 m/s.</p>
+</div></section>
+<section id="formulas" class="sec">
+<p class="sec-label"><span>02</span> Formulas in this lecture</p>
+<div class="fgrid">
+<div class="fcard" id="f-work-by-a-constant-force-96"><div class="fcard-top"><h4>Work by a constant force</h4><a class="src" href="#p96">p.96</a></div><div class="fcard-eq"><span class="tex-display" data-tex="W = F\,d\cos\theta = \vec{F}\cdot\vec{d}"></span></div><p class="fcard-note">θ is the angle between force and displacement. Only the component along the displacement does work: positive when it helps the motion, negative when it opposes, zero when perpendicular.</p></div>
+<div class="fcard" id="f-work-by-a-varying-force-103"><div class="fcard-top"><h4>Work by a varying force</h4><a class="src" href="#p103">p.103</a></div><div class="fcard-eq"><span class="tex-display" data-tex="W = \int_{x_i}^{x_f} F_x\,dx"></span></div><p class="fcard-note">The area under the force–position graph — the same quantity optical tweezers and AFM measure when unfolding a single protein.</p></div>
+<div class="fcard" id="f-kinetic-energy-105"><div class="fcard-top"><h4>Kinetic energy</h4><a class="src" href="#p105">p.105</a></div><div class="fcard-eq"><span class="tex-display" data-tex="K = \tfrac{1}{2}mv^2 = \frac{p^2}{2m}"></span></div><p class="fcard-note">Scales as v², which is why a fall at twice the speed carries four times the energy to be absorbed on impact.</p></div>
+<div class="fcard" id="f-work-energy-theorem-105"><div class="fcard-top"><h4>Work–energy theorem</h4><a class="src" href="#p105">p.105</a></div><div class="fcard-eq"><span class="tex-display" data-tex="W_{\text{net}} = K_f - K_i = \Delta K"></span></div><p class="fcard-note">The net work on a system equals the change in its kinetic energy — a shortcut from force straight to speed.</p></div>
+<div class="fcard" id="f-gravitational-potential-energy-106"><div class="fcard-top"><h4>Gravitational potential energy</h4><a class="src" href="#p106">p.106</a></div><div class="fcard-eq"><span class="tex-display" data-tex="U_g = mgy,\qquad W_{\text{ext}} = \Delta U_g"></span></div><p class="fcard-note">Depends only on the vertical height; the reference level is arbitrary, only ΔU matters.</p></div>
+<div class="fcard" id="f-elastic-potential-energy-110"><div class="fcard-top"><h4>Elastic potential energy</h4><a class="src" href="#p110">p.110</a></div><div class="fcard-eq"><span class="tex-display" data-tex="U_s = \tfrac{1}{2}kx^2"></span></div><p class="fcard-note">The energy stored in a spring displaced x from equilibrium, with k the spring constant.</p></div>
+<div class="fcard" id="f-work-done-by-a-spring-110"><div class="fcard-top"><h4>Work done by a spring</h4><a class="src" href="#p110">p.110</a></div><div class="fcard-eq"><span class="tex-display" data-tex="W_s = \tfrac{1}{2}kx_i^2 - \tfrac{1}{2}kx_f^2"></span></div><p class="fcard-note">The restoring force does negative work as the spring stretches and positive work as it returns.</p></div>
+<div class="fcard" id="f-conservation-of-mechanical-energy-114"><div class="fcard-top"><h4>Conservation of mechanical energy</h4><a class="src" href="#p114">p.114</a></div><div class="fcard-eq"><span class="tex-display" data-tex="K_i + U_i = K_f + U_f"></span></div><p class="fcard-note">Holds when only conservative forces act, so E = K + U stays constant.</p></div>
+<div class="fcard" id="f-with-non-conservative-work-114"><div class="fcard-top"><h4>With non-conservative work</h4><a class="src" href="#p114">p.114</a></div><div class="fcard-eq"><span class="tex-display" data-tex="K_i + U_i + W_{nc} = K_f + U_f"></span></div><p class="fcard-note">Friction and drag are not conservative: their work depends on the path and the energy becomes heat, which has to be tracked explicitly.</p></div>
+<div class="fcard" id="f-power-117"><div class="fcard-top"><h4>Power</h4><a class="src" href="#p117">p.117</a></div><div class="fcard-eq"><span class="tex-display" data-tex="P = \frac{W}{t},\qquad P = \vec{F}\cdot\vec{v}"></span></div><p class="fcard-note">1 W = 1 J/s. Example 4.10: 60.0 kg climbing 12.0 m in 20.0 s gives 353 W.</p></div>
+<div class="fcard" id="f-momentum-119"><div class="fcard-top"><h4>Momentum</h4><a class="src" href="#p119">p.119</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\vec{p} = m\vec{v}"></span></div><p class="fcard-note">A vector, in kg m/s. Kinetic energy in terms of it is K = p²/2m.</p></div>
+<div class="fcard" id="f-newton-s-second-law-in-momentum-form-119"><div class="fcard-top"><h4>Newton&#x27;s second law in momentum form</h4><a class="src" href="#p119">p.119</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\sum \vec{F} = \frac{d\vec{p}}{dt}"></span></div><p class="fcard-note">The net force is the time rate of change of momentum — the form that still holds when the mass changes.</p></div>
+<div class="fcard" id="f-impulse-120"><div class="fcard-top"><h4>Impulse</h4><a class="src" href="#p120">p.120</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\Delta p = m\,\Delta v"></span></div><p class="fcard-note">Example 4.11: the same 0.20 kg m/s of momentum change is 1.0 N over 0.20 s but 10 N over 0.020 s.</p></div>
+<div class="fcard" id="f-elastic-collision-condition-124"><div class="fcard-top"><h4>Elastic collision condition</h4><a class="src" href="#p124">p.124</a></div><div class="fcard-eq"><span class="tex-display" data-tex="v_{1i} - v_{2i} = -(v_{1f} - v_{2f})"></span></div><p class="fcard-note">The extra relation that comes with conserving both momentum and kinetic energy in a one-dimensional elastic collision.</p></div>
+<div class="fcard" id="f-perfectly-inelastic-collision-125"><div class="fcard-top"><h4>Perfectly inelastic collision</h4><a class="src" href="#p125">p.125</a></div><div class="fcard-eq"><span class="tex-display" data-tex="v_f = \frac{m_1v_{1i} + m_2v_{2i}}{m_1 + m_2}"></span></div><p class="fcard-note">The objects stick together. Momentum is conserved; kinetic energy is not — Example 4.12 loses about 90% of it.</p></div>
+</div></section>
+<section id="questions" class="sec">
+<p class="sec-label"><span>03</span> Practice</p>
+<p class="sec-note">Answer first, then tap. Each question comes from this lecture's own slides, and the answer links back to the slide.</p>
+<div class="qlist">
+<div class="qcard"><div class="qcard-q"><span class="qnum">1</span><div>An orderly pulls a trolley with 50.0 N at 30.0° above the horizontal over 3.00 m. How much work does the pull do?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>130 J. W = F d cos θ = (50.0)(3.00)cos30.0° = 130 J. The result does not depend on whether friction is present, or on whether the trolley moved at constant speed or accelerated — the work done by that one force is the same.</p><a class="src" href="#p98">slide p.98</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">2</span><div>A 6.0 kg cart at rest is pulled 3.0 m by a constant horizontal 12 N force on a frictionless floor. Use energy, not kinematics, to find its final speed.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>3.5 m/s. W = Fd cos0° = (12)(3.0) = 36 J, and W_net = ½mv_f² − 0, so v_f = √(2 × 36 / 6.0) = 3.5 m/s.</p><a class="src" href="#p99">slide p.99</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">3</span><div>A ball is dropped from 8.0 m. Find its speed at a height of 4.0 m and again as it reaches the ground.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>8.9 m/s at 4.0 m and 12.5 m/s at the ground. With U_i + K_i = U_f + K_f and v_i = 0: mg(8.0) = mg(4.0) + ½mv² gives v = √(2g × 4.0) = 8.9 m/s, and mg(8.0) = ½mv² gives v = √(2g × 8.0) = 12.5 m/s.</p><a class="src" href="#p116">slide p.116</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">4</span><div>A 60.0 kg student climbs 12.0 m vertically in 20.0 s at a steady pace. What is the average power output?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>353 W. Work against gravity W = mgh = (60.0)(9.8)(12.0) = 7060 J, and P = W/t = 7060/20.0 = 353 W — roughly four times resting metabolic power.</p><a class="src" href="#p118">slide p.118</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">5</span><div>A 50 g vial hits a hand at 4.0 m/s and stops. Compare the average force when it is caught over 0.20 s against being stopped in 0.020 s.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>1.0 N against 10 N. The momentum change is the same either way, Δp = (0.050)(4.0) = 0.20 kg·m/s; dividing by ten times less stopping time gives ten times the force. Same impulse, different force.</p><a class="src" href="#p120">slide p.120</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">6</span><div>A 10 g probe is fired at 50 m/s into a stationary 90 g gel block and embeds in it. Find the combined velocity and the fraction of kinetic energy lost.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>5.0 m/s, with about 90% of the kinetic energy lost. v_f = (0.010 × 50)/(0.100) = 5.0 m/s; KE_i = 12.5 J falls to KE_f = 1.25 J, so the rest became heat and deformation — while momentum was exactly conserved.</p><a class="src" href="#p126">slide p.126</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">7</span><div>A centrifuge rotor spins a sample in a circle at constant speed. How much work does the inward centripetal force do on the sample?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>Zero. The centripetal force is perpendicular to the displacement at every instant, and a force perpendicular to the motion does no work — even though the sample is accelerating the whole time.</p><a class="src" href="#p102">slide p.102</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">8</span><div>A 60 kg archer stands at rest on frictionless ice and fires a 0.030 kg arrow horizontally at 85 m/s. How fast does the archer move?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>4.25 cm/s in the opposite direction. With total momentum zero, m₁v₁f + m₂v₂f = 0, so v₁f = −(0.030/60)(85) = −4.25 cm/s.</p><a class="src" href="#p129">slide p.129</a></div></div>
+</div></section>
+<section id="flashcards" class="sec">
+<p class="sec-label"><span>04</span> Flashcards</p>
+<p class="sec-note">Tap a card to flip it.</p>
+<div class="flashes">
+<button class="flash" data-i="0" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Work</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">Energy transferred to an object&#x27;s motion by a force: W = Fd cos θ. Only the component along the displacement counts, so holding something still does no work.</span><span class="hint">slide p.96</span></span></span></span></button>
+<button class="flash" data-i="1" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Kinetic energy</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">K = ½mv² = p²/2m. It scales as the square of the speed, which is why doubling impact speed quadruples the energy to be absorbed.</span><span class="hint">slide p.105</span></span></span></span></button>
+<button class="flash" data-i="2" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Work–energy theorem</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The net work done on a system equals its change in kinetic energy, W_net = ΔK — a route from force to speed without kinematics.</span><span class="hint">slide p.105</span></span></span></span></button>
+<button class="flash" data-i="3" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Conservative force</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A force whose work is path-independent and fully reversible, and is zero around any closed loop — gravity and springs. Only these have a potential energy.</span><span class="hint">slide p.114</span></span></span></span></button>
+<button class="flash" data-i="4" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Non-conservative force</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A force whose work depends on the path and turns into heat — friction and drag. Its energy has to be tracked explicitly as W_nc.</span><span class="hint">slide p.114</span></span></span></span></button>
+<button class="flash" data-i="5" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Gravitational potential energy</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">U_g = mgy, depending only on vertical height. The reference level is arbitrary because only ΔU enters the equations.</span><span class="hint">slide p.106</span></span></span></span></button>
+<button class="flash" data-i="6" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Elastic potential energy</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">U_s = ½kx², the energy stored in a spring displaced x from equilibrium. Tendons behave this way, storing and returning energy in a stride.</span><span class="hint">slide p.110</span></span></span></span></button>
+<button class="flash" data-i="7" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Power</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The rate of doing work, P = W/t, or P = F·v for a constant force. Measured in watts, 1 W = 1 J/s.</span><span class="hint">slide p.117</span></span></span></span></button>
+<button class="flash" data-i="8" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Momentum</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">p = mv, a vector in kg m/s. Conserved in every isolated interaction, even when kinetic energy is not.</span><span class="hint">slide p.119</span></span></span></span></button>
+<button class="flash" data-i="9" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Impulse</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The change in momentum, Δp = mΔv. The same impulse spread over a longer time means a smaller force — the physics of a cushioned catch.</span><span class="hint">slide p.120</span></span></span></span></button>
+<button class="flash" data-i="10" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Elastic collision</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A collision that conserves both momentum and kinetic energy, giving the extra relation v₁ᵢ − v₂ᵢ = −(v₁f − v₂f).</span><span class="hint">slide p.124</span></span></span></span></button>
+<button class="flash" data-i="11" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Perfectly inelastic collision</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The objects stick together and move as one, v_f = (m₁v₁ᵢ + m₂v₂ᵢ)/(m₁ + m₂). Momentum is conserved; kinetic energy is not.</span><span class="hint">slide p.125</span></span></span></span></button>
+</div></section>
+</div>
+<section id="slides" class="sec slides-sec">
+  <div class="wrap narrow">
+    <p class="sec-label"><span>05</span> Slides</p>
+    <p class="sec-note">Every slide from the deck, in order, as text. The number on the left is the page in the original PDF.</p>
+    <div class="slide-tools"><input id="slideFilter" type="search" placeholder="Filter this lecture's slides…" autocomplete="off" aria-label="Filter slides"></div>
+    <div class="slides" id="slideList">
+<article class="slide" id="p91" data-page="91"><a class="slide-no" href="#p91">p.91</a><div class="slide-inner"><h4 class="slide-title">GENERAL PHYSICS I</h4><pre class="slide-body">Work, Energy, Power &amp; Momentum
+Why holding a heavy bag “does no work” — and what a falling test tube has in common with a recoiling
+archer
+
+First-year students: Microbiology · Biochemistry · Medical Biophysics · Biotechnology
+
+Reference: R. A. Serway &amp; J. W. Jewett, Physics for Scientists and Engineers, 10th ed., Cengage (2018)</pre></div></article>
+<article class="slide has-fig" id="p92" data-page="92"><a class="slide-no" href="#p92">p.92</a><div class="slide-inner"><h4 class="slide-title">Lecture 3 Problems</h4></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p92.jpg" alt="Slide 92 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig only-fig" id="p93" data-page="93"><a class="slide-no" href="#p93">p.93</a><div class="slide-inner"><p class="slide-empty">Figure-only slide. The PDF page carries no extractable text here — the figure below is the slide itself.</p></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p93.jpg" alt="Slide 93 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p94" data-page="94"><a class="slide-no" href="#p94">p.94</a><div class="slide-inner"><h4 class="slide-title">m = f/n = F/Fg</h4></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p94.jpg" alt="Slide 94 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p95" data-page="95"><a class="slide-no" href="#p95">p.95</a><div class="slide-inner"><h4 class="slide-title">ROADMAP</h4><pre class="slide-body">What this lecture covers
+  Work &amp; kinetic energy
+ 1
+  The precise physics meaning of “work”, and a shortcut from force straight to speed.
+
+  Potential energy &amp; conservation
+ 2
+  Gravitational and elastic energy, and the bookkeeping rule that ties it all together.
+
+  Power
+ 3
+  How fast work gets done — from muscle fibres and motor proteins to light bulbs.
+
+  Momentum, impulse &amp; collisions
+ 4
+  A second way to measure motion — one that is conserved even when energy is not.</pre></div></article>
+<article class="slide has-fig" id="p96" data-page="96"><a class="slide-no" href="#p96">p.96</a><div class="slide-inner"><h4 class="slide-title">Work Done by a Constant Force</h4><pre class="slide-body">Work is the process of energy transfer to the motion of an object via application of a force.
+
+  Which one can do more Work?
+
+  W = F·d·cosθ  W ≡ FΔr cosθ
+
+  W = F Δr cosθ = F ⋅ Δr
+
+  N ⋅ m ≡ J joule = kg ⋅ m 2 /s 2</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p96.jpg" alt="Slide 96 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p97" data-page="97"><a class="slide-no" href="#p97">p.97</a><div class="slide-inner"><h4 class="slide-title">Quick Quiz</h4><pre class="slide-body">Rank the situations in order of the work done by the force on the object, from most positive
+to most negative.  W = F Δr cosθ  (c), (a), (d), (b)
+
+  W &gt; 0 Work done on the system
+  W &lt; 0 Work done by the system
+
+  Only the force component ALONG the displacement does work
+  θ is the angle between the force and the displacement vectors.
+  • W &gt; 0: force helps the motion (e.g. pulling in the direction of travel)
+  • W &lt; 0: force opposes the motion (e.g. friction, braking)
+  • W = 0: force perpendicular to motion, OR no displacement at all</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p97.jpg" alt="Slide 97 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p98" data-page="98"><a class="slide-no" href="#p98">p.98</a><div class="slide-inner"><h4 class="slide-title">Example 4.1 — Pulling a hospital trolley</h4><pre class="slide-body">An orderly pulls a supply trolley with a force of 50.0 N at 30.0° above the horizontal,
+displacing it 3.00 m across a flat corridor. Find the work done by the pull, and discuss the
+work done by friction and by gravity.
+
+Work done by the applied force
+
+W = Fd·cosθ = (50.0)(3.00) cos(30.0°)
+W = 130 J
+
+This result does not depend on whether friction is
+present, or whether the trolley moved at constant
+speed or accelerated.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p98.jpg" alt="Slide 98 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p99" data-page="99"><a class="slide-no" href="#p99">p.99</a><div class="slide-inner"><h4 class="slide-title">WORKED EXAMPLE</h4><pre class="slide-body">Example 4.2 — Pulling an equipment cart
+A 6.0 kg instrument cart, initially at rest, is pulled 3.0 m across a frictionless lab floor by a constant
+horizontal force of 12 N. (A) Find the work done by the pull. (B) Find the cart’s final speed — using
+energy, not kinematics.
+
+  (A) Work done by the pull  (B) Apply the work–energy theorem
+
+  Force and displacement are both  Wnet = ½mvf² − 0, so:
+  horizontal, so θ = 0:
+  vf = √(2Wnet/m) = √(2×36/6.0) = 3.5 m/s
+  W = Fd·cos0° = (12)(3.0) = 36 J</pre></div></article>
+<article class="slide has-fig" id="p100" data-page="100"><a class="slide-no" href="#p100">p.100</a><div class="slide-inner"><h4 class="slide-title">CHALLENGE EXAMPLE</h4><pre class="slide-body"> Example 4.3 — The work done by a single motor protein
+A myosin motor head takes one ~10 nm step along
+an actin filament, pulling with a roughly constant
+force of about 5 pN. Find the mechanical work
+done in one step.
+
+  (A) Work done in one step
+  W = Fd = (5×10-12)(10×10-9)  ‫الميوسين هو عائلة من البروتينات‬
+  W ≈ 5.0×10-20 J per step  ‫الحركية الجزيئية الموجودة في‬
+  ‫ وتستخدم الطاقة‬،‫الخاليا حقيقية النواة‬
+  ‫الناتجة عن تحلل جزيئات األينوسين‬
+  The number match within the same order of  ‫ثالثي الفوسفات لتوليد القوة والحركة‬
+  magnitude — a single ATP molecule carries almost  .‫على طول خيوط األكتين‬
+  exactly enough chemical energy to supply one
+  mechanical step of a molecular motor. Nothing here
+  was a coincidence: it is why muscle contraction runs
+  on ATP, one molecule at a time.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p100.jpg" alt="Slide 100 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p101" data-page="101"><a class="slide-no" href="#p101">p.101</a><div class="slide-inner"><h4 class="slide-title">Example 4.4: Work Done by a Constant Force</h4><pre class="slide-body">  A particle moving in the xy plane undergoes a
+
+  displacement given by r = 2.0ˆi  3.0ˆj m as a
+
+  constant force F = 5.0ˆi  2.0ˆj N acts on the
+  particle. Calculate the work done by F on the
+  particle.
+
+
+  W = F ⋅ Δr =  5.0ˆi  2.0ˆj N  ⋅  2.0ˆi  3.0ˆj m
+
+
+  = 5.0ˆi ⋅ 2.0ˆi  5.0ˆi ⋅ 3.0ˆj  2.0ˆj ⋅ 2.0ˆi  2.0ˆj ⋅ 3.0ˆj N ⋅ m
+
+  = 10  0  0  6 N ⋅ m = 16 J</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p101.jpg" alt="Slide 101 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p102" data-page="102"><a class="slide-no" href="#p102">p.102</a><div class="slide-inner"><h4 class="slide-title">CHECK YOURSELF</h4><pre class="slide-body">Quick quiz — sign of work
+For each situation, is the work done BY the named force on the object positive, negative, or zero?
+
+  A nurse lifts a patient chart straight up at constant velocity — work by the lifting force
+  Positive (force and displacement same direction)
+
+  A centrifuge rotor spins a sample in a circle at constant speed — work by the inward (centripetal) force
+  Zero (force ⊥ displacement at every instant)
+
+  A syringe plunger is pushed in against the fluid’s resistance — work by the fluid’s resistive force on the plunger
+  Negative (resistive force opposes the plunger’s motion)</pre></div></article>
+<article class="slide has-fig" id="p103" data-page="103"><a class="slide-no" href="#p103">p.103</a><div class="slide-inner"><h4 class="slide-title">Work Done by a Varying Force</h4><pre class="slide-body">  xf
+
+  lim Σ Fx Δx = ∫ Fx dx
+  xf
+W ≈ Fx Δx  A real biophysics tool built on exactly
+  Δx → 0  xi
+  xi  this idea
+  xf
+
+W ≈ Σ Fx Δx
+  xf
+  W = ∫ Fx dx  Optical tweezers and atomic force
+  xi  microscopy (AFM) stretch a single DNA
+  xi
+  strand or unfold a single protein while
+  recording force versus extension — a
+  force-distance curve.
+  The area under that curve is literally the
+  mechanical work needed to unfold the
+  molecule — a direct, modern research
+  application of the same idea on this
+  slide, just at the nanometre scale.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p103.jpg" alt="Slide 103 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p104" data-page="104"><a class="slide-no" href="#p104">p.104</a><div class="slide-inner"><h4 class="slide-title">Example 4.5: Calculating Total Work Done from a Graph</h4><pre class="slide-body">A force acting on a particle varies with x as shown in the figure. Calculate the
+work done by the force on the particle as it moves from x = 0 to x = 6.0 m.
+
+  WA to B =  5.0 N  4.0 m  = 20 J
+  1
+  WB to C =   5.0 N  2.0 m  = 5.0 J
+  2
+  WA to C = WA to B  WB to C
+  = 20 J  5.0 J = 25 J</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p104.jpg" alt="Slide 104 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p105" data-page="105"><a class="slide-no" href="#p105">p.105</a><div class="slide-inner"><h4 class="slide-title">Type 1: Work–Kinetic Energy Theorem</h4><pre class="slide-body">  1  1
+  Wext = K f − K i = ΔK  Wext =  mv f 2 − mvi 2
+  2  2
+  When work is done on a system and the only change
+  in the system is in the speed of its members, the net
+  work done on the system equals the change in
+  kinetic energy of the system
+
+  KE = ½mv² — and why v², not v
+ Why this matters for injury biomechanics
+ A fall or collision at twice the speed carries four times the kinetic energy to be absorbed by
+ tissue and bone on impact — not twice. This v² scaling is the core physical reason small
+ increases in vehicle or fall speed produce disproportionately severe injuries.
+ Enormously useful whenever a force varies in a complicated way during the motion (muscle
+ contraction, fluid drag) but you only care about the start and end speeds.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p105.jpg" alt="Slide 105 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p106" data-page="106"><a class="slide-no" href="#p106">p.106</a><div class="slide-inner"><h4 class="slide-title">Type 2: Potential Energy of a System</h4><pre class="slide-body">A) Potential energy is energy that an object has because of its position.
+The body loses its potential energy when a Work done by the force.
+Gravitational potential energy: depends only on vertical height of
+object above surface of Earth
+  Δr =  y f − yi  ˆj
+
+
+  Wext = Fapp ⋅ Δr
+
+
+  = mgˆj ⋅  y f − yi  ˆj
+  = mgy f − mgyi
+
+  U g ≡ mgy  Wext = ΔU g</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p106.jpg" alt="Slide 106 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p107" data-page="107"><a class="slide-no" href="#p107">p.107</a><div class="slide-inner"><h4 class="slide-title">Example 4.6: A Block Pulled on a Frictionless Surface</h4><pre class="slide-body">  A 6.0-kg block initially at rest is pulled to the right along a frictionless,
+  horizontal surface by a constant horizontal force of magnitude 12 N.
+  Find the block’s speed after it has moved through a horizontal distance
+  of 3.0 m.
+  1  1
+Wext = ΔK = K f − K i = mv f − 0 = mv f 2
+  2
+
+  2  2
+  2Wext  2 F Δx
+  vf =  =
+  m  m
+
+  2 12 N  3.0 m
+vf =  = 3.5 m/s
+  6.0 kg</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p107.jpg" alt="Slide 107 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p108" data-page="108"><a class="slide-no" href="#p108">p.108</a><div class="slide-inner"><h4 class="slide-title">B)Work Done by a Spring (Elastic Potential Energy)</h4></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p108.jpg" alt="Slide 108 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p109" data-page="109"><a class="slide-no" href="#p109">p.109</a><div class="slide-inner"><h4 class="slide-title">B)Work Done by a Spring (Elastic Potential Energy)</h4><pre class="slide-body">  Fs = −kx
+
+  Fs = Fs ˆi = −kxˆi</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p109.jpg" alt="Slide 109 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p110" data-page="110"><a class="slide-no" href="#p110">p.110</a><div class="slide-inner"><h4 class="slide-title">Elastic (spring) potential energy</h4><pre class="slide-body">Work Done by a Spring  1
+  F = −kx  U  =  k x 2
+
+  2
+
+  Work done by restoring (Elastic) force
+
+  1 2 1
+   −kx  dx =
+  xf
+Ws = ∫  kxi − kx f 2
+  xi  2  2</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p110.jpg" alt="Slide 110 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p111" data-page="111"><a class="slide-no" href="#p111">p.111</a><div class="slide-inner"><h4 class="slide-title">ELASTIC POTENTIAL ENERGY</h4><pre class="slide-body">Example 4.7: Work done by a spring
+
+  Worked example — measuring k  Tendons as biological springs
+  The Achilles tendon stretches and stores
+  A spring stretches 2.0 cm when a 0.55  elastic energy as your foot lands while
+  kg mass hangs from it at rest. Find k and  running, then releases much of it back
+  the elastic PE stored.  on push-off — reducing the muscular
+  (metabolic) work your calf must do each
+  kd = mg → k = mg/d = (0.55)(9.8)/0.020 =  stride. This elastic recoil is a major
+  270 N/m  reason running is far more efficient than
+  its raw muscle force output would
+  U = ½kd² = ½(270)(0.020)² = 0.054 J  suggest.</pre></div></article>
+<article class="slide has-fig" id="p112" data-page="112"><a class="slide-no" href="#p112">p.112</a><div class="slide-inner"><h4 class="slide-title">Example 4.8 — Measuring k for a spring</h4><pre class="slide-body">The spring is hung vertically, and an object of mass m is attached to its lower end.
+Under the action of the “load” mg, the spring stretches a distance d from its
+equilibrium position.
+(A) If a spring is stretched 2.0 cm by a suspended object having
+a mass of 0.55 kg, what is the force constant of the spring?
+
+  𝐹𝑔 = 𝑚𝑔 ,
+ 𝐹𝑠 = −𝑘∆𝑦 = −𝑘 𝑦𝑓 − 𝑦𝑖 = 𝑘 𝑦𝑖 − 𝑦𝑓 = 𝑘𝑑
+
+  mg   0.55 kg  9.80 m/s 2
+
+  k=  =
+  d  2.0 × 10−2 m
+  = 2.7 × 102 N/m</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p112.jpg" alt="Slide 112 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p113" data-page="113"><a class="slide-no" href="#p113">p.113</a><div class="slide-inner"><h4 class="slide-title">Example 4.8 — Measuring k for a spring</h4><pre class="slide-body">(B) How much work is done by the spring on the object as it stretches through this
+distance?  1
+  Ws = 0 − kd 2
+  2
+  = −  2.7 × 10 N/m  2.0 × 10 m
+  1  2  −2  2
+
+  2
+  = −5.4 × 10−2 J
+
+(C) How much work is done by the weight of the object?
+  W = F ⋅ Δr =  mg  d  cos 0 = mgd
+  =  0.55 kg   9.80 m/s 2  2.0 × 10−2 m  = 1.1×10 −1 J</pre></div></article>
+<article class="slide" id="p114" data-page="114"><a class="slide-no" href="#p114">p.114</a><div class="slide-inner"><h4 class="slide-title">CONSERVATION OF ENERGY</h4><pre class="slide-body">The energy bookkeeping rule
+  Conservative vs. non-conservative forces
+  Work W : ΔK / ΔUs / ΔUg
+  Conservative (gravity, spring): work is path-
+  independent and fully reversible. Non-
+  1 2  U g ≡ mgy
+K≡  mv  Us = ½ kx 2  conservative (friction, drag): work depends on
+  2  path, energy becomes heat. Work done over any
+  closed loop (same start and end point) is zero
+
+  If only conservative forces act:
+  KEi + Ui = KEf + Uf
+  (mechanical energy E = KE + U stays constant)
+
+  If friction/drag also act: KEi + Ui + Wnc = KEf + Uf — energy “lost” to heat must be tracked explicitly.
+
+Some forces has NO potential (such as friction) these called non-conservative forces</pre></div></article>
+<article class="slide has-fig" id="p115" data-page="115"><a class="slide-no" href="#p115">p.115</a><div class="slide-inner"><h4 class="slide-title">Conservation of Energy</h4><pre class="slide-body">If the system is Conservative:
+
+ W = ΔK  W = −ΔU
+ΔK = −ΔU  ΔK  Δ U = 0
+  Uf  Kf  = U i  Ki
+
+At any instant U + K = constant
+(Total mechanical energy)
+  U K =E</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p115.jpg" alt="Slide 115 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p116" data-page="116"><a class="slide-no" href="#p116">p.116</a><div class="slide-inner"><pre class="slide-body">Example 4.9 : A ball is dropped from height 8.0 m above the ground. Determine the speed of the ball when:
+ (A) it is at a height 4.0 m above the ground.
+ (B) it reaches the ground.
+
+  (A) Initial : v = 0  y = 8.0 m
+  Final : v =??  y = 4.0 m
+
+  Ui  Ki = Uf  Kf
+
+  (B) Initial : v = 0  y = 8.0 m
+  Final : v =??  y = 0.0 m
+
+  Ui  Ki = Uf  Kf</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p116.jpg" alt="Slide 116 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p117" data-page="117"><a class="slide-no" href="#p117">p.117</a><div class="slide-inner"><h4 class="slide-title">POWER</h4><pre class="slide-body">Power: how fast work gets done
+Two processes can involve identical total work, yet feel completely different — because they take
+different amounts of time. Power is the rate of doing work (or transferring energy):
+  P=W/t  (constant force: P = Fv)
+ Units
+  Power in the body
+ SI: watt, 1 W = 1 J/s = 1 kg.m2/s3
+ Older/clinical unit: 1 horsepower ≈ 746 W  Resting metabolic power output is
+ 1 kWh (kilowatt-hour) = 3.6×10⁶ J — a unit of ENERGY, despite  roughly 80–100 W — you continuously
+ the name, used on electricity bills.
+  dissipate about as much power as an
+  old incandescent light bulb.
+  W
+  Pavg =  Average resting cardiac power output
+  Δt  (pressure × blood flow rate — the fluid
+  version of P=Fv) is on the order of 1 W;
+  dW = F ⋅ dr  trained muscle can briefly exceed 1000 W
+  during an explosive effort.
+  dW  dr
+  P=  = F⋅  = F⋅v  12
+  dt  dt</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p117.jpg" alt="Slide 117 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p118" data-page="118"><a class="slide-no" href="#p118">p.118</a><div class="slide-inner"><h4 class="slide-title">WORKED EXAMPLE</h4><pre class="slide-body">Example 4.10 — Climbing the stairs
+A 60.0 kg student climbs a stairwell, rising 12.0 m vertically, in 20.0 s at a steady
+pace. Find the average power output, and compare it to a household light bulb.
+
+  Work done against gravity
+  W = mgh = (60.0)(9.8)(12.0)
+  W = 7060 J
+  Average power
+  P = W/t = 7060 / 20.0 = 353 W</pre></div></article>
+<article class="slide has-fig" id="p119" data-page="119"><a class="slide-no" href="#p119">p.119</a><div class="slide-inner"><h4 class="slide-title">LINEAR MOMENTUM</h4><pre class="slide-body">  A second way to measure motion
+Momentum combines mass and velocity into one quantity that turns out to be conserved in
+every isolated interaction — collisions, explosions, recoils — even when kinetic energy is not.
+  p = mv
+  Momentum vs. kinetic energy  Why it matters for impact biomechanics
+  p is a VECTOR (units kg·m/s); KE is a scalar.  A heavy, slow-moving gurney and a light, fast-moving
+  Since v = p/m: K = ½mv² = p²/2m — the same motion, two  instrument can carry the SAME momentum, yet very
+  related but different quantities.  different kinetic energy. The next slide shows why that
+  distinction matters.
+
+  dv
+  Σ F = ma = m  dt  The time rate of change of the linear
+  momentum of a particle is equal to the
+  d  mv   dp
+  net force acting on the particle. It is
+  ΣF =  dt
+  =
+  dt
+  useful to study phenomena in which the
+  mass changes.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p119.jpg" alt="Slide 119 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p120" data-page="120"><a class="slide-no" href="#p120">p.120</a><div class="slide-inner"><h4 class="slide-title">WORKED EXAMPLE</h4><pre class="slide-body">  Example 4.11 — Catching a dropped sample vial
+A 50 g vial falls and strikes a technician’s hand at 4.0 m/s, coming to rest. Compare the average force if it is
+caught gently over 0.20 s (cushioned glove) versus stopped abruptly in 0.020 s (bare hand against a hard
+counter).
+
+  Step 1 — the impulse needed is the same  Step 2 — but the force is NOT the same
+  either way  Gentle: F = 0.20 / 0.20 = 1.0 N
+  Δp = mΔv = (0.050)(4.0 − 0)  Abrupt: F = 0.20 / 0.020 = 10 N
+  Δp = 0.20 kg·m/s  Ten times the force, purely because the stopping
+  time was ten times shorter — same momentum
+  change either way.</pre></div></article>
+<article class="slide has-fig" id="p121" data-page="121"><a class="slide-no" href="#p121">p.121</a><div class="slide-inner"><h4 class="slide-title">Isolated System (Momentum)</h4><pre class="slide-body">  Δp tot = 0
+
+we have not specified whether the forces are conservative or non conservative. We have also not indicated
+whether or not the forces are constant. The only requirement is that the forces must be internal to the system.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p121.jpg" alt="Slide 121 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p122" data-page="122"><a class="slide-no" href="#p122">p.122</a><div class="slide-inner"><h4 class="slide-title">Collisions in One Dimension</h4><pre class="slide-body">  Elastic  Inelastic
+Momentum (P) is conserved  Momentum (P) is conserved
+Kinetic energy (K) is conserved Kinetic energy (K) is not conserved
+
+  Perfectly Inelastic
+  The two objects move as one object or vice versa  Not- perfectly Inelastic</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p122.jpg" alt="Slide 122 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig only-fig" id="p123" data-page="123"><a class="slide-no" href="#p123">p.123</a><div class="slide-inner"><p class="slide-empty">Figure-only slide. The PDF page carries no extractable text here — the figure below is the slide itself.</p></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p123.jpg" alt="Slide 123 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p124" data-page="124"><a class="slide-no" href="#p124">p.124</a><div class="slide-inner"><h4 class="slide-title">Elastic Collisions</h4><pre class="slide-body">pi = p f → m1v1i  m2 v2i = m1v1 f  m2 v2 f
+  1  1  1  1
+Ki = K f →  m1v1i 2  m2 v2i 2 = m1v1 f 2  m2 v2 f 2
+  2  2  2  2
+
+  m1v1i  m2 v2i = m1v1 f  m2 v2 f
+
+  v1i − v2i = −  v1 f − v2 f</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p124.jpg" alt="Slide 124 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p125" data-page="125"><a class="slide-no" href="#p125">p.125</a><div class="slide-inner"><h4 class="slide-title">Perfectly Inelastic Collisions</h4><pre class="slide-body">  Δp = 0  The same conservation law applies
+  m1 v1i  m2 v 2i
+  Δpi = Δp f  vf =  when ONE object becomes two
+  m1  m2  (firing, recoil, a cell dividing apart)
+m1 v1i  m2 v 2i =  m1  m2  v f  as when two become one.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p125.jpg" alt="Slide 125 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p126" data-page="126"><a class="slide-no" href="#p126">p.126</a><div class="slide-inner"><h4 class="slide-title">WORKED EXAMPLE</h4><pre class="slide-body">Example 4.12 — A ballistic impact test
+In a biomechanics-lab impact tester, a 10 g sampling probe is fired at 50 m/s into a
+stationary 90 g gel block, embedding instantly (a perfectly inelastic collision). Find their
+combined velocity just after impact, and the fraction of kinetic energy lost.
+
+  Momentum conservation  Where did the kinetic energy go?
+  KEi = ½(0.010)(50)² = 12.5 J
+  m₁v₁ + m₂(0) = (m₁+m₂)vf  KEf = ½(0.100)(5.0)² = 1.25 J
+
+  vf = (0.010)(50) / (0.100) = 5.0 m/s  ≈ 90% of the kinetic energy converted
+  to heat and deformation — yet
+  momentum is still exactly conserved.</pre></div></article>
+<article class="slide has-fig" id="p127" data-page="127"><a class="slide-no" href="#p127">p.127</a><div class="slide-inner"><h4 class="slide-title">Example 4.13:</h4><pre class="slide-body">  Carry Collision Insurance !
+An 1 800-kg car stopped at a traffic light is struck from the rear by a 900-kg
+car. The two cars become entangled, moving along the same path as that of
+the originally moving car. If the smaller car were moving at 20.0 m/s before
+the collision, what is the velocity of the entangled cars after the collision?
+
+  Δp = 0 ⇒ pi = p f ⇒ m1v1 =  m1  m2  v f
+
+  m1v1   900 kg  20.0 m/s
+  vf =  =  = 6.67 m/s
+  m1  m2  900 kg  1800 kg</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p127.jpg" alt="Slide 127 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p128" data-page="128"><a class="slide-no" href="#p128">p.128</a><div class="slide-inner"><h4 class="slide-title">Example 4.13:</h4><pre class="slide-body">  Carry Collision Insurance !
+Suppose we exchange the masses of the cars. What if
+a stationary 900-kg car is struck by a moving 1 800-
+kg car? Is the final speed the same as before?
+
+  Final speed is higher.
+
+  m1v1  1800 kg  20.0 m/s
+vf =  =  = 13.3 m/s
+  m1  m2  1800 kg  900 kg</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p128.jpg" alt="Slide 128 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p129" data-page="129"><a class="slide-no" href="#p129">p.129</a><div class="slide-inner"><h4 class="slide-title">Example 4.14:</h4><pre class="slide-body">  The Archer
+A 60-kg archer stands at rest on frictionless ice and fires a 0.030-kg arrow
+horizontally at 85 m/s. With what velocity does the archer move across the ice
+after firing the arrow?
+  1m = 60 kg, m = 0.030 kg, and v = 85ˆi m/s
+  2  2f
+
+  Δp = 0 → p f − pi = 0 ⇒ p f = p i
+  ⇒ m1 v1 f  m2 v 2 f = 0
+  m
+  v1 f = − 2 v 2 f
+  m1
+   0.030 kg
+  = −
+   60 kg
+    ˆ
+   85 i m/s
+  = −4.25 ˆi cm/s</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p129.jpg" alt="Slide 129 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p130" data-page="130"><a class="slide-no" href="#p130">p.130</a><div class="slide-inner"><h4 class="slide-title">Example 4.14:</h4><pre class="slide-body">  The Archer
+What if the arrow were fired in a direction that
+makes an angle θ with the horizontal? How will that
+change the recoil velocity of the archer?
+
+  m1v1 f  m2 v2 f cos θ =
+
+  v1 f = −
+  m2
+  m1
+
+  v2 f cos θ = − 4.25 cm/s ˆi cos θ</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p130.jpg" alt="Slide 130 of Work, Energy, Power &amp; Momentum" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p131" data-page="131"><a class="slide-no" href="#p131">p.131</a><div class="slide-inner"><h4 class="slide-title">SUMMARY · PART 1</h4><pre class="slide-body">Keep in mind: Work, Energy &amp; Power
+ Work  Kinetic energy  Conservation &amp;
+ • W = Fd·cosθ (constant  • KE = ½mv² — scales as v²  power
+  force)  • Conservative force: path-
+  • Work–energy theorem:
+ • W = area under F-x graph  Wnet = ΔKE  independent, reversible
+  (varying force)  • KEi+Ui = KEf+Uf
+ • W &gt; 0 helps motion, W &lt; 0  (conservative only)
+  opposes it
+  Potential energy
+  • Non-conservative: track Wnc
+  • Gravitational: U = mgh  (heat) too
+ • W = 0 if F ⊥ d, or d = 0
+  • Elastic (spring): U = ½kx²  • Power: P = W/t = Fv
+  • Reference level is arbitrary
+  — only ΔU matters</pre></div></article>
+<article class="slide" id="p132" data-page="132"><a class="slide-no" href="#p132">p.132</a><div class="slide-inner"><h4 class="slide-title">SUMMARY · PART 2</h4><pre class="slide-body">Keep in mind: Momentum &amp; Collisions
+ Momentum  Conservation  Collisions
+ • p = mv — a VECTOR  • Isolated system: pi = pf  • Elastic: p and KE both
+  conserved
+ • K = p²/2m links it to kinetic  • True for collisions AND
+  energy  explosions/recoil  • Inelastic: p conserved, KE is
+  not
+ • Equal KE does NOT mean  • Holds even when KE is not
+  equal p unless masses are  conserved  • Perfectly inelastic: objects
+  equal  stick together</pre></div></article>
+<article class="slide" id="p133" data-page="133"><a class="slide-no" href="#p133">p.133</a><div class="slide-inner"><h4 class="slide-title">HOMEWORK</h4><pre class="slide-body">  https://classroom.google.com/c/ODkyMDQ3MzY2ODc2?cjc=qx5jbuqg
+  OR
+Problems  https://cnulearn.eng.cu.edu.eg/login/index.php?loginredirect=1
+
+  1  A lab technician pushes a 15 kg box of glassware 4.0 m across  2  A spring (k = 400 N/m) in a lab retractor is compressed 3.0 cm
+  a bench with a horizontal force of 40 N while friction does  from equilibrium. Find the elastic potential energy stored,
+  −60 J of work on the box. Find the net work done and the  and the speed a 0.050 kg pointer would have if all that energy
+  box’s final speed if it started at rest.  converted to its kinetic energy.
+
+  3  4
+  A 65 kg person runs up a 4.0 m flight of stairs in 3.5 s. Find  A 0.20 kg ball is thrown straight up and leaves the hand at 15
+  their average power output, and express it as a multiple of  m/s. Using energy conservation, find its maximum height and
+  resting metabolic power (≈90 W).  its speed when it is 5.0 m above the launch point.
+
+  5  A kinesin motor protein carries a vesicle a distance of 8 nm
+  per step against an average load force of 6 pN. Find the work
+  done per step, and how many ATP molecules (ΔG ≈ 5.1×10-20
+  J each) would be needed to supply that much energy if the
+  motor were 100% efficient.</pre></div></article>
+</div></div></section>
+<nav class="lec-nav"><div class="wrap narrow"><div class="lec-nav-in"><a class="navcard prev" href="ahmed-3.html"><span>Previous</span><strong>Newton&#x27;s Laws, Forces &amp; Circular Motion</strong></a><a class="navcard next" href="ahmed-5.html"><span>Next</span><strong>Elasticity, Fluids &amp; Heat</strong></a></div></div></nav>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Built from Dr Ahmed's and Dr Abeer's lecture decks. Every word on this site comes from those slides; slide numbers are the original PDF pages.</p>
+    <p class="muted"><a href="../index.html">All lectures</a> · <a href="../formulas.html">Formulas</a> · <a href="../search.html">Search</a></p>
+  </div>
+</footer>
+<script src="../assets/katex/katex.min.js" defer></script>
+<script src="../assets/js/data.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+</body></html>

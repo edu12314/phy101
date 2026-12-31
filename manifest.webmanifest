@@ -1,0 +1,15 @@
+{
+ "name": "PHY 101 \u2014 study site",
+ "short_name": "PHY 101",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#f7f4ee",
+ "theme_color": "#f7f4ee",
+ "icons": [
+  {
+   "src": "assets/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

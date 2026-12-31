@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lecture 6 · Oscillations, Waves &amp; Sound — PHY 101</title>
+<meta name="description" content="Oscillations, Waves &amp; Sound (General Physics II, Dr Abeer Abdullah). 35 slides as searchable text, with formulas, questions and flashcards.">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-page="Lecture 6 · Oscillations, Waves &amp; Sound — PHY 101">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark">PHY</span><span class="brand-num">101</span></a>
+    <nav class="topnav">
+      <a href="../index.html" class="on">Lectures</a>
+      <a href="../formulas.html">Formulas</a>
+      <a href="../flashcards.html">Flashcards</a>
+      <a href="../search.html">Search</a>
+    </nav>
+    <button class="iconbtn searchbtn" data-goto="../search.html" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="lecture">
+<div class="lec-head">
+  <div class="wrap narrow">
+    <p class="kicker"><a href="../index.html#abeer">General Physics II</a> · Dr Abeer Abdullah</p>
+    <h1>Oscillations, Waves &amp; Sound</h1>
+    <p class="lec-meta">
+      <span class="pill">Lecture 6</span>
+      <span class="dot">·</span> <span>35 slides</span>
+      <span class="dot">·</span> <span>PDF pp. 169–203</span>
+      <span class="dot">·</span> <span>13 formulas</span>
+      <span class="dot">·</span> <span>8 questions</span>
+      <span class="dot">·</span> <span>11 cards</span>
+    </p>
+    <div class="lec-actions">
+      <button class="btn done-toggle" data-lec="abeer-6">Mark as done</button>
+      <a class="btn ghost" href="#slides">Jump to slides</a>
+      <span class="lec-progress" data-for="abeer-6"><span class="bar"><span class="fill"></span></span><span class="lec-progress-txt">not started</span></span>
+    </div>
+  </div>
+</div>
+<div class="wrap"><div class="lec-banner"><div class="ban-imgs">
+<img src="../assets/slides/abeer/p174.jpg" alt="Slide 174" decoding="async">
+<img src="../assets/slides/abeer/p186.jpg" alt="Slide 186" decoding="async">
+<img src="../assets/slides/abeer/p197.jpg" alt="Slide 197" decoding="async">
+</div></div></div>
+<div class="wrap narrow">
+<section id="walkthrough" class="sec">
+<p class="sec-label"><span>01</span> Walkthrough</p>
+<div class="prose">
+<p>This lecture covers two topics that look separate and are not: oscillation and waves. The bridge is that a wave is a disturbance propagating through a medium whose particles each oscillate — the slide says it outright, a particle on a string vibrates up and down in simple harmonic motion as the wave travels along the string. That is why oscillation comes first.</p>
+<p>Simple harmonic motion starts from Hooke&#x27;s law. A block on a spring feels F_s = −kx, and Newton&#x27;s second law turns that into a_x = −(k/m)x: the acceleration is proportional to the displacement and opposite in direction. That single relation is the definition of simple harmonic motion, and everything else follows from it. Proposing x = A cos ωt and substituting gives −kx = −mω²x, so k = mω² and ω = √(k/m). The angular frequency is set entirely by the spring constant and the mass — not by the amplitude.</p>
+<p>From ω come the rest of the quantities. The period is T = 2π/ω, the maximum speed is v_max = ωA because the cosine&#x27;s derivative peaks at ωA, and the maximum acceleration is a_max = ω²A at the turning points where the displacement is largest. The quiz about the distance travelled in one full cycle is a check on what a cycle means: from x = A out to −A and back is 4A, not 2A.</p>
+<p>The energy treatment is the elegant part. The kinetic energy is ½mv² and the potential energy is ½kx²; substituting the sinusoidal forms gives K proportional to sin² and U proportional to cos², and since sin² + cos² = 1 the total is E = ½kA², a constant. That constancy is what makes the energy approach useful: at any position, ½mv² + ½kx² = ½kA², which rearranges to v = ±ω√(A² − x²). So the speed at any position follows from the amplitude alone, and v_max = ωA at the equilibrium position x = 0, which is exactly where the potential energy is zero.</p>
+<p>The two worked examples use the same block-spring system twice. A 200 g block on a 5.00 N/m spring gives ω = 5.00 rad/s, T = 1.26 s, v_max = 0.250 m/s and a_max = 1.25 m/s². A 0.500 kg cart on a 20.0 N/m spring with a 3.00 cm amplitude gives v_max = 0.190 m/s, and at x = 2.00 cm the speed is 0.141 m/s with K = 5.00 × 10⁻³ J and U = 4.00 × 10⁻³ J — the two energies adding to the 9.00 × 10⁻³ J total that ½kA² predicts.</p>
+<p>Waves then begin with classification. By nature: mechanical waves, which need a medium, and electromagnetic waves, which do not. By propagation: transverse, where the medium moves perpendicular to the direction of travel; longitudinal, where it moves parallel, as in the compressed coils of a spring; and complex combinations. The defining feature is that a wave transfers energy over a distance without transferring matter.</p>
+<p>The vocabulary is then fixed precisely: displacement y, amplitude A, wavelength λ, period T, and frequency f, with the frequency of the wave equal to the frequency of the oscillation of one particle of the medium. The general travelling wave is y = f(x − vt) for propagation in +x and y = f(x + vt) for −x, and the sinusoidal case is y = A sin(kx − ωt + φ), where k is the wave number, ω the angular frequency, and φ the phase constant. Wave speed ties them together: v = λ/T = λf = ω/k.</p>
+<p>The remaining slides apply that to strings, to power, to sound and to standing waves. On a string the speed is set by the medium: v = √(T/μ), with μ the mass per unit length and T the tension, so tightening a string speeds the wave up. The power a wave carries is P = ½μω²A²v — which is why a high frequency and a large amplitude are expensive to produce. Sound is a longitudinal wave of compressions and rarefactions, and its intensity from a point source falls as 1/r² because the same power spreads over a sphere: I = P/(4πr²). Standing waves come from two identical waves travelling in opposite directions: adding them with the sum-to-product identity gives y = (2A sin kx)cos ωt, a pattern with fixed nodes and antinodes where adjacent nodes are λ/2 apart and a node to an adjacent antinode is λ/4. Under boundary conditions at both ends the allowed wavelengths are set by the length, giving f_n = nv/(2L) — the harmonics of a string.</p>
+</div></section>
+<section id="formulas" class="sec">
+<p class="sec-label"><span>02</span> Formulas in this lecture</p>
+<div class="fgrid">
+<div class="fcard" id="f-simple-harmonic-motion-condition-170"><div class="fcard-top"><h4>Simple harmonic motion condition</h4><a class="src" href="#p170">p.170</a></div><div class="fcard-eq"><span class="tex-display" data-tex="F_s = -kx \;\Rightarrow\; a_x = -\frac{k}{m}x"></span></div><p class="fcard-note">The acceleration is proportional to the displacement and opposite in direction — the definition of simple harmonic motion.</p></div>
+<div class="fcard" id="f-angular-frequency-of-a-spring-173"><div class="fcard-top"><h4>Angular frequency of a spring</h4><a class="src" href="#p173">p.173</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\omega = \sqrt{\frac{k}{m}}"></span></div><p class="fcard-note">Set by the spring constant and the mass only — not by the amplitude.</p></div>
+<div class="fcard" id="f-period-175"><div class="fcard-top"><h4>Period</h4><a class="src" href="#p175">p.175</a></div><div class="fcard-eq"><span class="tex-display" data-tex="T = \frac{2\pi}{\omega}"></span></div><p class="fcard-note">One full cycle. Example: ω = 5.00 rad/s gives T = 1.26 s.</p></div>
+<div class="fcard" id="f-maximum-speed-and-acceleration-177"><div class="fcard-top"><h4>Maximum speed and acceleration</h4><a class="src" href="#p177">p.177</a></div><div class="fcard-eq"><span class="tex-display" data-tex="v_{\max} = \omega A,\qquad a_{\max} = \omega^2 A"></span></div><p class="fcard-note">v_max occurs at the equilibrium position, a_max at the turning points where the displacement is largest.</p></div>
+<div class="fcard" id="f-total-energy-of-an-oscillator-179"><div class="fcard-top"><h4>Total energy of an oscillator</h4><a class="src" href="#p179">p.179</a></div><div class="fcard-eq"><span class="tex-display" data-tex="E = \tfrac{1}{2}kA^2 = \tfrac{1}{2}mv_{\max}^2"></span></div><p class="fcard-note">Constant, because ½mv² + ½kx² = ½kA² at every position.</p></div>
+<div class="fcard" id="f-velocity-at-any-position-179"><div class="fcard-top"><h4>Velocity at any position</h4><a class="src" href="#p179">p.179</a></div><div class="fcard-eq"><span class="tex-display" data-tex="v = \pm\omega\sqrt{A^2 - x^2}"></span></div><p class="fcard-note">From the energy relation; the sign is set by which way the oscillator is moving.</p></div>
+<div class="fcard" id="f-wave-speed-189"><div class="fcard-top"><h4>Wave speed</h4><a class="src" href="#p189">p.189</a></div><div class="fcard-eq"><span class="tex-display" data-tex="v = \frac{\lambda}{T} = \lambda f = \frac{\omega}{k}"></span></div><p class="fcard-note">The relation between wavelength, frequency, wave number and angular frequency.</p></div>
+<div class="fcard" id="f-sinusoidal-wave-189"><div class="fcard-top"><h4>Sinusoidal wave</h4><a class="src" href="#p189">p.189</a></div><div class="fcard-eq"><span class="tex-display" data-tex="y(x,t) = A\sin(kx - \omega t + \varphi)"></span></div><p class="fcard-note">k is the wave number, ω the angular frequency, φ the phase constant at t = 0 and x = 0.</p></div>
+<div class="fcard" id="f-wave-speed-on-a-string-193"><div class="fcard-top"><h4>Wave speed on a string</h4><a class="src" href="#p193">p.193</a></div><div class="fcard-eq"><span class="tex-display" data-tex="v = \sqrt{\frac{T}{\mu}}"></span></div><p class="fcard-note">T is the tension and μ the mass per unit length. Tightening the string raises the speed.</p></div>
+<div class="fcard" id="f-power-carried-by-a-wave-on-a-string-195"><div class="fcard-top"><h4>Power carried by a wave on a string</h4><a class="src" href="#p195">p.195</a></div><div class="fcard-eq"><span class="tex-display" data-tex="P = \tfrac{1}{2}\mu\omega^2A^2v"></span></div><p class="fcard-note">Example: μ = 0.0500 kg/m, T = 80.0 N, f = 60.0 Hz and A = 6.00 cm need 512 W.</p></div>
+<div class="fcard" id="f-intensity-of-sound-from-a-point-source-197"><div class="fcard-top"><h4>Intensity of sound from a point source</h4><a class="src" href="#p197">p.197</a></div><div class="fcard-eq"><span class="tex-display" data-tex="I = \frac{P_{\text{avg}}}{4\pi r^2}"></span></div><p class="fcard-note">The same power spread over a sphere, so intensity falls as 1/r².</p></div>
+<div class="fcard" id="f-standing-wave-199"><div class="fcard-top"><h4>Standing wave</h4><a class="src" href="#p199">p.199</a></div><div class="fcard-eq"><span class="tex-display" data-tex="y = (2A\sin kx)\cos\omega t"></span></div><p class="fcard-note">Adjacent nodes are λ/2 apart; a node to the adjacent antinode is λ/4.</p></div>
+<div class="fcard" id="f-harmonics-of-a-string-fixed-at-both-ends-202"><div class="fcard-top"><h4>Harmonics of a string fixed at both ends</h4><a class="src" href="#p202">p.202</a></div><div class="fcard-eq"><span class="tex-display" data-tex="f_n = \frac{nv}{2L} = \frac{n}{2L}\sqrt{\frac{T}{\mu}},\qquad n = 1,2,3,\ldots"></span></div><p class="fcard-note">The allowed wavelengths are λ_n = 2L/n; the boundary conditions pick out the harmonics.</p></div>
+</div></section>
+<section id="questions" class="sec">
+<p class="sec-label"><span>03</span> Practice</p>
+<p class="sec-note">Answer first, then tap. Each question comes from this lecture's own slides, and the answer links back to the slide.</p>
+<div class="qlist">
+<div class="qcard"><div class="qcard-q"><span class="qnum">1</span><div>A 200 g block on a spring of k = 5.00 N/m is displaced 5.00 cm and released. Find the period, the maximum speed and the maximum acceleration.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>T = 1.26 s, v_max = 0.250 m/s, a_max = 1.25 m/s². ω = √(k/m) = √(5.00/0.200) = 5.00 rad/s, so T = 2π/ω = 1.26 s; v_max = ωA = (5.00)(0.0500) = 0.250 m/s; a_max = ω²A = (25.0)(0.0500) = 1.25 m/s².</p><a class="src" href="#p175">slide p.175</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">2</span><div>A 0.500 kg cart on a 20.0 N/m spring oscillates with amplitude 3.00 cm. Find its maximum speed, its speed at x = 2.00 cm, and the kinetic and potential energies there.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>v_max = 0.190 m/s; at x = 2.00 cm v = 0.141 m/s, K = 5.00 × 10⁻³ J and U = 4.00 × 10⁻³ J. ω = √(20.0/0.500) = 6.32 rad/s, so v_max = ωA = 0.190 m/s and v = ω√(A² − x²) = 0.141 m/s.</p><a class="src" href="#p182">slide p.182</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">3</span><div>A block on a spring is pulled to x = A and released. Through what total distance does it travel in one full cycle?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>4A — answer (d). It goes from A to −A, a distance of 2A, and then back from −A to A, another 2A.</p><a class="src" href="#p171">slide p.171</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">4</span><div>A sinusoidal wave has amplitude 15 cm, wavelength 40 cm and frequency 8 Hz. Find the wave number, period, angular frequency and speed.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>k = 15.7 rad/m, T = 0.125 s, ω = 50.3 rad/s, v = 3.2 m/s. k = 2π/λ = 2π/0.40; T = 1/f = 1/8; ω = 2πf = 50.3 rad/s; v = λf = (0.40)(8) = 3.2 m/s.</p><a class="src" href="#p191">slide p.191</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">5</span><div>A uniform string of mass 0.3 kg and length 6 m passes over a pulley and supports a 2 kg object. Find the speed of a pulse along the string.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>About 19.8 m/s. μ = m/L = 0.3/6 = 0.050 kg/m and T = Mg = (2)(9.8) = 19.6 N, so v = √(T/μ) = √(19.6/0.050) = 19.8 m/s.</p><a class="src" href="#p194">slide p.194</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">6</span><div>A taut string with μ = 5.00 × 10⁻² kg/m is under 80.0 N of tension. How much power is needed to generate 60.0 Hz waves of amplitude 6.00 cm?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>512 W. With v = √(T/μ) = 40.0 m/s and ω = 2πf = 377 rad/s, P = ½μω²A²v = ½(0.0500)(377)²(0.0600)²(40.0) = 512 W.</p><a class="src" href="#p196">slide p.196</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">7</span><div>A point source emits 80.0 W of sound. What is the intensity 3.00 m away?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>About 0.71 W/m². I = P/(4πr²) = 80.0/(4π × 3.00²) = 0.707 W/m².</p><a class="src" href="#p198">slide p.198</a></div></div>
+<div class="qcard"><div class="qcard-q"><span class="qnum">8</span><div>Two waves y₁ = 4.0 sin(3.0x − 2.0t) and y₂ = 4.0 sin(3.0x + 2.0t) travel in opposite directions. Write the standing wave.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>y = 8.0 sin(3.0x) cos(2.0t) cm. Adding the two with sin a + sin b gives 2A sin kx cos ωt, so the amplitude doubles to 2 × 4.0 = 8.0 and the position part keeps k = 3.0 while the time part keeps ω = 2.0.</p><a class="src" href="#p200">slide p.200</a></div></div>
+</div></section>
+<section id="flashcards" class="sec">
+<p class="sec-label"><span>04</span> Flashcards</p>
+<p class="sec-note">Tap a card to flip it.</p>
+<div class="flashes">
+<button class="flash" data-i="0" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Simple harmonic motion</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">Motion in which the acceleration is proportional to the displacement and opposite in direction, a = −(k/m)x. A mass on a spring is the model.</span><span class="hint">slide p.170</span></span></span></span></button>
+<button class="flash" data-i="1" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Angular frequency</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">ω = √(k/m) for a spring, in rad/s. It is fixed by the spring constant and the mass, not by the amplitude.</span><span class="hint">slide p.173</span></span></span></span></button>
+<button class="flash" data-i="2" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Amplitude</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The maximum displacement from equilibrium, A. The total energy of the oscillator is ½kA².</span><span class="hint">slide p.179</span></span></span></span></button>
+<button class="flash" data-i="3" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Period</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The time for one complete cycle, T = 2π/ω.</span><span class="hint">slide p.175</span></span></span></span></button>
+<button class="flash" data-i="4" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Transverse wave</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A wave in which the medium moves perpendicular to the direction of propagation, as a particle on a plucked string moves up and down.</span><span class="hint">slide p.186</span></span></span></span></button>
+<button class="flash" data-i="5" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Longitudinal wave</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A wave in which the medium moves parallel to the direction of propagation — compressions and rarefactions, as in sound.</span><span class="hint">slide p.186</span></span></span></span></button>
+<button class="flash" data-i="6" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Wavelength</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">λ, the minimum distance between two adjacent corresponding points — crest to crest or trough to trough.</span><span class="hint">slide p.187</span></span></span></span></button>
+<button class="flash" data-i="7" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Wave number</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">k = 2π/λ, in rad/m, the spatial equivalent of the angular frequency. Wave speed is v = ω/k.</span><span class="hint">slide p.189</span></span></span></span></button>
+<button class="flash" data-i="8" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Wave speed on a string</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">v = √(T/μ): set by the tension and the mass per unit length, that is by the medium and not by the source.</span><span class="hint">slide p.193</span></span></span></span></button>
+<button class="flash" data-i="9" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Standing wave</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The pattern from two identical waves travelling in opposite directions: y = (2A sin kx)cos ωt, with fixed nodes λ/2 apart.</span><span class="hint">slide p.199</span></span></span></span></button>
+<button class="flash" data-i="10" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Node and antinode</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A node is a point of zero displacement; an antinode is a point of maximum displacement. Adjacent nodes are λ/2 apart, a node to the adjacent antinode λ/4.</span><span class="hint">slide p.201</span></span></span></span></button>
+</div></section>
+</div>
+<section id="slides" class="sec slides-sec">
+  <div class="wrap narrow">
+    <p class="sec-label"><span>05</span> Slides</p>
+    <p class="sec-note">Every slide from the deck, in order, as text. The number on the left is the page in the original PDF.</p>
+    <div class="slide-tools"><input id="slideFilter" type="search" placeholder="Filter this lecture's slides…" autocomplete="off" aria-label="Filter slides"></div>
+    <div class="slides" id="slideList">
+<article class="slide has-fig" id="p169" data-page="169"><a class="slide-no" href="#p169">p.169</a><div class="slide-inner"><h4 class="slide-title">General Physics II</h4><pre class="slide-body">  Prof. Dr. Abeer Abdullah
+  abeerh@sci.cu.edu.eg
+
+  Oscillatory Motion
+  Lecture 5
+Reference:
+Raymond A. Serway, John W. Jewett - Physics for Scientists and Engineers with Modern Physics-Cengage Learning (2018), 10th edition</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p169.jpg" alt="Slide 169 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p170" data-page="170"><a class="slide-no" href="#p170">p.170</a><div class="slide-inner"><h4 class="slide-title">Motion of an Object Attached to a Spring</h4><pre class="slide-body">  Fs = −kx
+
+k is force constant
+(N/m)
+
+  k
+  Σ Fx = max ⇒ −kx = max ⇒ ax = − m x</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p170.jpg" alt="Slide 170 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p171" data-page="171"><a class="slide-no" href="#p171">p.171</a><div class="slide-inner"><h4 class="slide-title">Quick Quiz</h4><pre class="slide-body">A block on the end of a spring is pulled to position x = A and released from
+rest. In one full cycle of its motion, through what total distance does it
+travel?
+
+(a) A/2
+(b) A
+(c) 2A
+(d) 4A</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p171.jpg" alt="Slide 171 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p172" data-page="172"><a class="slide-no" href="#p172">p.172</a><div class="slide-inner"><h4 class="slide-title">Mathematical Description of Simple Harmonic Motion</h4><pre class="slide-body">Its unit is rad/s
+
+  x = A cos ωt</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p172.jpg" alt="Slide 172 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p173" data-page="173"><a class="slide-no" href="#p173">p.173</a><div class="slide-inner"><h4 class="slide-title">Mathematical Description of Simple Harmonic Motion</h4><pre class="slide-body">  F=-kx
+  - k x = - m ω2 x
+  k = m ω2  k
+  ω=
+  ω2 = k/m  m</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p173.jpg" alt="Slide 173 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p174" data-page="174"><a class="slide-no" href="#p174">p.174</a><div class="slide-inner"><h4 class="slide-title">Mathematical Description of Simple Harmonic Motion</h4><pre class="slide-body">  F=-kx
+  - k x = - m ω2 x  k
+  k = m ω2  ω=
+  ω2 = k/m
+  m</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p174.jpg" alt="Slide 174 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p175" data-page="175"><a class="slide-no" href="#p175">p.175</a><div class="slide-inner"><h4 class="slide-title">Example: A Block-Spring System</h4><pre class="slide-body">A 200-g block connected to a light spring for which the force constant is 5.00 N/m is
+free to oscillate on a frictionless, horizontal surface. The block is displaced 5.00 cm from
+equilibrium and released from rest as in the figure.
+(A) Find the period of its motion.
+
+  k  5.00 N/m
+  ω=  =  −3
+  = 5.00 rad/s
+  m  200 × 10 kg
+  2π
+  T=
+  ω
+  2π
+  =  = 1.26 s
+  5.00 rad/s</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p175.jpg" alt="Slide 175 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p176" data-page="176"><a class="slide-no" href="#p176">p.176</a><div class="slide-inner"><h4 class="slide-title">Example: A Block-Spring System</h4><pre class="slide-body">(B) Determine the maximum speed of the block.
+
+  vmax = ωΑ
+  =  5.00 rad/s   5.00 × 10 −2 m  = 0.250 m/s</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p176.jpg" alt="Slide 176 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p177" data-page="177"><a class="slide-no" href="#p177">p.177</a><div class="slide-inner"><h4 class="slide-title">Example: A Block-Spring System</h4><pre class="slide-body">(C) What is the maximum acceleration of the block?
+
+  amax = ω A
+  2
+
+  =  5.00 rad/s   5.00 × 10 m  = 1.25 m/s
+  −2
+  2  2</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p177.jpg" alt="Slide 177 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p178" data-page="178"><a class="slide-no" href="#p178">p.178</a><div class="slide-inner"><h4 class="slide-title">Energy of the Simple Harmonic Oscillator</h4><pre class="slide-body">  1  1
+  K = mv = mω 2 A2 sin 2 ω t ) φ
+  2
+
+  2  2
+  k
+
+  1  1
+  U s = kx = kA2 cos 2 ω t ) φ
+  2
+
+  2  2
+  1 2
+E = K  U s = kA sin 2 ωt ) φ   cos 2 ωt ) φ
+  2
+
+  sin θ  cos θ =
+  2  2
+
+  1 2
+  ⇒ E = kA  mω2 = k</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p178.jpg" alt="Slide 178 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p179" data-page="179"><a class="slide-no" href="#p179">p.179</a><div class="slide-inner"><h4 class="slide-title">Energy of the Simple Harmonic Oscillator</h4><pre class="slide-body">  1 2 1 2 1 2
+  E = K  U s = mv  kx = kA
+  2  2  2  1 2 1 2
+Velocity at any position  E = kA = mvmax
+  k 2
+
+  k
+  v=±  A − x 2
+  = ±ω A 2
+  − x 2 ω=
+  m
+  2  2
+  m
+  𝑘
+  νmax =  A
+  νmax = ω A (at x = 0 Equilibrium Position)  𝑚</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p179.jpg" alt="Slide 179 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p180" data-page="180"><a class="slide-no" href="#p180">p.180</a><div class="slide-inner"><h4 class="slide-title">Energy of the Simple Harmonic Oscillator</h4></div><figure class="slide-fig"><img src="../assets/slides/abeer/p180.jpg" alt="Slide 180 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p181" data-page="181"><a class="slide-no" href="#p181">p.181</a><div class="slide-inner"><h4 class="slide-title">Harmonic Oscillators as Models</h4></div><figure class="slide-fig"><img src="../assets/slides/abeer/p181.jpg" alt="Slide 181 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p182" data-page="182"><a class="slide-no" href="#p182">p.182</a><div class="slide-inner"><h4 class="slide-title">Example: Oscillations on a Horizontal Surface</h4><pre class="slide-body"> A 0.500-kg cart connected to a light spring for which the force constant is 20.0
+ N/m oscillates on a frictionless, horizontal air track. Use an energy approach
+ to respond to the questions below.
+ (A) Calculate the maximum speed of the cart if the amplitude of the motion is
+ 3.00 cm.
+
+  νmax = ω A
+
+  k  20.0 N/m
+vmax =  A=   0.030 0 m  = 0.190 m/s
+  m  0.500 kg</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p182.jpg" alt="Slide 182 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p183" data-page="183"><a class="slide-no" href="#p183">p.183</a><div class="slide-inner"><h4 class="slide-title">Example: Oscillations on a Horizontal Surface</h4><pre class="slide-body">(B) What is the velocity of the cart when the position is 2.00 cm?
+
+  v=±
+  m
+
+  k 2
+  A −x
+  2
+
+  =±
+  20.0 N/m
+  0.500 kg
+
+   0.030 0 m  −  0.020 0 m
+  2  2
+
+  = ±0.141 m/s</pre></div></article>
+<article class="slide" id="p184" data-page="184"><a class="slide-no" href="#p184">p.184</a><div class="slide-inner"><h4 class="slide-title">Example: Oscillations on a Horizontal Surface</h4><pre class="slide-body">(C) Compute the kinetic and potential energies of the system when the
+position of the cart is 2.00 cm.
+
+  1 2 1
+  K = mv =  0.500 kg  0.141 m/s  = 5.00 × 10 J
+  −3
+  2
+
+  2  2
+
+  1 2 1
+  U s = kx =  20.0 N/m  0.020 0 m  = 4.00 × 10 J
+  −3
+  2
+
+  2  2</pre></div></article>
+<article class="slide" id="p185" data-page="185"><a class="slide-no" href="#p185">p.185</a><div class="slide-inner"><h4 class="slide-title">Types of Waves</h4><pre class="slide-body">According to nature:
+1- Mechanical waves
+ Some physical medium is being disturbed.
+ The wave is the propagation of a disturbance through a medium.
+2- Electromagnetic waves
+ No medium required.
+ Examples are light, radio waves, x-rays
+General Features of Waves: In wave motion, energy is transferred
+ over a distance. Matter is not transferred over a distance.</pre></div></article>
+<article class="slide has-fig" id="p186" data-page="186"><a class="slide-no" href="#p186">p.186</a><div class="slide-inner"><h4 class="slide-title">Types of Waves</h4><pre class="slide-body">According to propagation mode:
+1- Transverse Wave
+2- longitudinal waves
+3- complex waves
+A transverse wave is a traveling wave or pulse that causes the
+elements of the disturbed medium to move perpendicular to the
+direction of wave propagation. This is illustrated in Figure 1,
+where particle P on the string vibrates up and down in a simple
+harmonic motion as the wave propagates horizontally along the
+string.
+
+A longitudinal wave is a traveling wave or pulse that causes the elements of the disturbed medium
+to move parallel to the direction of wave propagation.
+When the left end of the long, stretched spring, shown in Figure 2, is pushed to the right and then
+pulled to the left, a pulse is moving down the spring. This movement creates a sudden
+compression of a region of the coils.</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p186.jpg" alt="Slide 186 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p187" data-page="187"><a class="slide-no" href="#p187">p.187</a><div class="slide-inner"><h4 class="slide-title">Waves</h4><pre class="slide-body">The displacement (y): This is the distance of any particle on the wave from its undisturbed
+(equilibrium) position. It has the unit of meter (m).
+The amplitude (A): This is the maximum displacement of any point on the wave from its
+undisturbed (equilibrium) position. It has the unit of meter (m).
+The wavelength (λ): This is the minimum distance between any two adjacent points in the
+wave (e.g.) crest to crest or trough to trough. It has the unit of meter (m).
+The period (T): This is the time taken by a particle on the wave to make one complete
+vibration. It is also the time taken by the wave to move a complete wavelength. It has the unit
+of second (s).
+The frequency (f): This is the number of crests (or troughs, or any other point on the wave)
+that pass a given point in a unit time interval. The frequency of the wave is the same as the
+frequency of the simple harmonic oscillation of one particle of the medium.</pre></div></article>
+<article class="slide has-fig" id="p188" data-page="188"><a class="slide-no" href="#p188">p.188</a><div class="slide-inner"><h4 class="slide-title">Travelling Waves</h4><pre class="slide-body">General form of wave equation:
+y = f ( x – v t ) wave propagates in +x direction
+y = f ( x + v t ) wave propagates in -x direction
+v is the speed of wave</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p188.jpg" alt="Slide 188 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p189" data-page="189"><a class="slide-no" href="#p189">p.189</a><div class="slide-inner"><h4 class="slide-title">Sinusoidal Wave</h4><pre class="slide-body">The wave equation is:
+  y  x, t  = A sin  kx − ωt  φ
+y may be position, pressure, Electric field, …
+k is called the wave number
+
+ ω is called the angular frequency  1
+  f =
+  T
+φ is the initial phase at t = 0 , x = 0 (phase constant)
+
+Wave speed:  Examples
+  Sound waves in fluid: y = pressure
+  Δx λ  ω  Electromagnetic wave: y = E , B fields
+  v=  =  v=  and v = λ f
+  Δt T  k
+  wave in string: y = transverse position</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p189.jpg" alt="Slide 189 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p190" data-page="190"><a class="slide-no" href="#p190">p.190</a><div class="slide-inner"><h4 class="slide-title">Sinusoidal Wave</h4><pre class="slide-body">Sinusoidal Wave is periodic with respect to time
+
+So, it has periodic time and frequency
+
+Sinusoidal Wave is periodic with respect to
+  distance
+
+So, it has wavelength</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p190.jpg" alt="Slide 190 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p191" data-page="191"><a class="slide-no" href="#p191">p.191</a><div class="slide-inner"><h4 class="slide-title">Example</h4><pre class="slide-body">A sinusoidal wave traveling in the +x direction has amplitude of 15 cm, a wavelength of
+ 40 cm, and a frequency of 8 Hz. The vertical position of an element of the medium at t =
+ 0 and x = 0 is also 15 cm as shown in Figure
+(a) Find the wave number k, period T, angular frequency ω, and speed v of the wave.
+
+Given:
+λ = 0.4 m , ym= 0.15 m , f = 8 Hz
+at t = 0 , x = 0 y= 0.15 m</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p191.jpg" alt="Slide 191 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p192" data-page="192"><a class="slide-no" href="#p192">p.192</a><div class="slide-inner"><h4 class="slide-title">Sinusoidal Waves on Strings</h4><pre class="slide-body">y = A sin  kx − ωt
+
+ v y ,max = ω A
+ a y ,max = ω A</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p192.jpg" alt="Slide 192 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p193" data-page="193"><a class="slide-no" href="#p193">p.193</a><div class="slide-inner"><h4 class="slide-title">Wave Speed in a String</h4><pre class="slide-body">The speed of the wave depends on:
+ 1- the physical characteristics of the string.
+ 2- the tension to which the string is subjected.
+Linear density is the mass per unit length (kg/m)
+Tension is the force acting on the string (N)</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p193.jpg" alt="Slide 193 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p194" data-page="194"><a class="slide-no" href="#p194">p.194</a><div class="slide-inner"><h4 class="slide-title">Example</h4><pre class="slide-body">A uniform string has a mass of 0.3 kg and a length of 6m. The
+ string passes over a pulley and supports a 2 kg object. Find
+ the speed of a pulse traveling along this string.
+
+Given:
+1- String m= 0.3 kg , L = 6.0 m
+2- Load M = 2 kg</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p194.jpg" alt="Slide 194 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p195" data-page="195"><a class="slide-no" href="#p195">p.195</a><div class="slide-inner"><h4 class="slide-title">Rate of Energy Transfer by Sinusoidal (Power)</h4><pre class="slide-body">  1
+  Eλ = U λ  K λ = μω A λ
+  2 2
+
+  2
+
+  TMW Eλ 12 μω 2 A2 λ 1  2 2λ
+  P=  =  =  = μω A
+  Δt  T  T  2  T
+  1
+  P = μω 2 A2 v</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p195.jpg" alt="Slide 195 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p196" data-page="196"><a class="slide-no" href="#p196">p.196</a><div class="slide-inner"><h4 class="slide-title">Example: Power Supplied to a Vibrating String</h4><pre class="slide-body">A taut string for which μ = 5.00 × 10−2 kg/m is under a tension of 80.0 N. How
+much power must be supplied to the string to generate sinusoidal waves at a
+frequency of 60.0 Hz and an amplitude of 6.00 cm?
+
+  1
+  P = μω A v
+  2 2
+
+  2
+  1   T
+  P = μ  2π f  A   =  π  f A μT
+  2
+
+  2  2 2 2
+  2
+  2   μ
+  P = 2π   60.0 Hz   0.060 0 m
+  2  2  2
+
+  ×   0.050 0 kg/m  80.0 N
+  = 512 W</pre></div></article>
+<article class="slide has-fig" id="p197" data-page="197"><a class="slide-no" href="#p197">p.197</a><div class="slide-inner"><h4 class="slide-title">Sound Waves</h4><pre class="slide-body">Rarefactions (regions of low pressure)
+Compressions (regions of high pressure)
+
+  s  x, t  = smax cos  kx − ωt
+  smax : displacement amplitude  Intensity of Sound Waves
+
+  1. Audible waves   Power avg   Power avg
+  I =  =
+  2. Infrasonic waves  A  4π r 2
+  3. Ultrasonic waves</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p197.jpg" alt="Slide 197 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p198" data-page="198"><a class="slide-no" href="#p198">p.198</a><div class="slide-inner"><h4 class="slide-title">Example</h4><pre class="slide-body">A point source emits sound waves with an average power output
+of 80.0 W.
+Find the intensity 3.00 m from the source.</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p198.jpg" alt="Slide 198 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p199" data-page="199"><a class="slide-no" href="#p199">p.199</a><div class="slide-inner"><h4 class="slide-title">Standing Waves</h4><pre class="slide-body">y1 = A sin  kx − ωt  y2 = A sin  kx  ωt
+
+y = y1  y2 = A sin  kx − ωt   A sin  kx  ωt
+
+* sin  a ± b  = sin a cos b ± cos a sin b
+
+  y =  2 A sin kx  cos ωt</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p199.jpg" alt="Slide 199 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p200" data-page="200"><a class="slide-no" href="#p200">p.200</a><div class="slide-inner"><h4 class="slide-title">Example</h4><pre class="slide-body">Two waves traveling in opposite directions produce a standing wave. The
+individual wave functions are
+  y1 = 4.0sin  3.0 x − 2.0t
+  y2 = 4.0sin  3.0 x  2.0t
+where x and y are measured in centimeters and t is in seconds.
+(A) Find the wave function of produced a standing wave
+
+y =  2 A sin kx  cos ωt = 89.0sin 3.0 x cos 2.0t</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p200.jpg" alt="Slide 200 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p201" data-page="201"><a class="slide-no" href="#p201">p.201</a><div class="slide-inner"><h4 class="slide-title">Standing Waves</h4><pre class="slide-body">y =  2 A sin kx  cos ωt  The distance between adjacent antinodes is equal to λ/2.
+  The distance between adjacent nodes is equal to λ/2.
+  The distance between a node and an adjacent antinode is λ/4
+  .
+
+  3π 5π π
+nodes: kx = 0, π  2π  3π   antinodes: kx =
+  2 2  2
+  λ  3λ  nλ
+x = 0, , λ  ,... =  n = 0,1, 2,...  x=
+  λ 3λ 5λ
+  ,
+  nλ
+  ,... =  n = 1,3,5,...
+  2  2  2  4 4  4  4</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p201.jpg" alt="Slide 201 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide has-fig" id="p202" data-page="202"><a class="slide-no" href="#p202">p.202</a><div class="slide-inner"><h4 class="slide-title">Analysis Model: Waves Under Boundary Conditions</h4><pre class="slide-body">  v=λf
+  v  v
+  fn =  =n  n = 1, 2,3,...
+  λn  2L
+  v=  T /μ
+
+  n  T
+  fn =  n = 1, 2,3,...
+  2L  μ
+  2L
+ λn =  n = 1, 2, 3,...  f1 =
+  1  T
+  n  2L  μ</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p202.jpg" alt="Slide 202 of Oscillations, Waves &amp; Sound" width="960" height="540" loading="lazy" decoding="async"></figure></article>
+<article class="slide" id="p203" data-page="203"><a class="slide-no" href="#p203">p.203</a><div class="slide-inner"><h4 class="slide-title">Problems</h4><pre class="slide-body">1- The cart in this example could have been set into motion by releasing the cart from rest at x
+= 3.00 cm. What if the cart were released from the same position, but with an initial velocity of
+v = –0.100 m/s? What are the total energy and the new amplitude and maximum speed of the
+cart?
+
+2- A 1.00-kg object is attached to a horizontal spring. The spring is initially stretched by
+0.100 m, and the object is released from rest there. It proceeds to move without friction. The
+next time the speed of the object is zero is 0.500 s later. What is the maximum speed of the
+object?
+
+3- Tension is maintained in a string as in Figure. The observed wave speed is v
+= 24.0 m/s when the suspended mass is m = 3.00 kg.
+(a) What is the mass per unit length of the string?
+(b) What is the wave speed when the suspended mass is m = 2.00 kg?</pre></div></article>
+</div></div></section>
+<nav class="lec-nav"><div class="wrap narrow"><div class="lec-nav-in"><a class="navcard prev" href="abeer-5.html"><span>Previous</span><strong>Magnetic Fields and Forces</strong></a><a class="navcard next" href="abeer-7.html"><span>Next</span><strong>Wave Optics</strong></a></div></div></nav>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Built from Dr Ahmed's and Dr Abeer's lecture decks. Every word on this site comes from those slides; slide numbers are the original PDF pages.</p>
+    <p class="muted"><a href="../index.html">All lectures</a> · <a href="../formulas.html">Formulas</a> · <a href="../search.html">Search</a></p>
+  </div>
+</footer>
+<script src="../assets/katex/katex.min.js" defer></script>
+<script src="../assets/js/data.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+</body></html>
