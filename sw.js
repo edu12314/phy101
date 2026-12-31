@@ -64,6 +64,9 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
+  // never intercept media: range requests must go straight to the network
+  if (r.headers.has('range') || r.destination === 'video' || r.destination === 'audio' ||
+      /\.(mp4|m4v|webm|mp3|wav)$/i.test(new URL(r.url).pathname)) return;
   e.respondWith(caches.match(r).then(hit => hit || fetch(r).then(res => {
     const copy = res.clone();
     caches.open(CACHE).then(c => c.put(r, copy));

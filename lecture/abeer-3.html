@@ -45,6 +45,7 @@
     </p>
     <div class="lec-actions">
       <button class="btn done-toggle" data-lec="abeer-3">Mark as done</button>
+      <a class="btn ghost" href="#watch">Watch</a>
       <a class="btn ghost" href="#slides">Jump to slides</a>
       <span class="lec-progress" data-for="abeer-3"><span class="bar"><span class="fill"></span></span><span class="lec-progress-txt">not started</span></span>
     </div>
@@ -55,6 +56,14 @@
 <img src="../assets/slides/abeer/p71.jpg" alt="Slide 71" decoding="async">
 <img src="../assets/slides/abeer/p82.jpg" alt="Slide 82" decoding="async">
 </div></div></div>
+<div class="wrap narrow"><section id="watch" class="sec">
+<p class="sec-label"><span>▶</span> Watch</p>
+<p class="sec-note">Narrated walkthrough of this lecture, 3 parts. The slides advance with the voice.</p>
+<div class="videos">
+<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/abeer-3-part1.mp4"></video><figcaption><b>Part 1</b> · Capacitance and the parallel-plate capacitor</figcaption></figure>
+<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/abeer-3-part2.mp4"></video><figcaption><b>Part 2</b> · Capacitors in series and parallel</figcaption></figure>
+<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/abeer-3-part3.mp4"></video><figcaption><b>Part 3</b> · Energy stored and where capacitors appear in medicine</figcaption></figure>
+</div></section></div>
 <div class="wrap narrow">
 <section id="walkthrough" class="sec">
 <p class="sec-label"><span>01</span> Walkthrough</p>
@@ -70,12 +79,12 @@
 <section id="formulas" class="sec">
 <p class="sec-label"><span>02</span> Formulas in this lecture</p>
 <div class="fgrid">
-<div class="fcard" id="f-definition-of-capacitance-58"><div class="fcard-top"><h4>Definition of capacitance</h4><a class="src" href="#p58">p.58</a></div><div class="fcard-eq"><span class="tex-display" data-tex="C = \frac{Q}{\Delta V}"></span></div><p class="fcard-note">The charge on either plate divided by the potential difference between them. Unit: the farad, 1 F = 1 C/V.</p></div>
-<div class="fcard" id="f-capacitance-of-a-parallel-plate-capacitor-62"><div class="fcard-top"><h4>Capacitance of a parallel-plate capacitor</h4><a class="src" href="#p62">p.62</a></div><div class="fcard-eq"><span class="tex-display" data-tex="C = \frac{\varepsilon_0 A}{d}"></span></div><p class="fcard-note">Depends only on the geometry (area A, separation d) and the medium between the plates — not on the charge or the voltage.</p></div>
-<div class="fcard" id="f-field-between-parallel-plates-62"><div class="fcard-top"><h4>Field between parallel plates</h4><a class="src" href="#p62">p.62</a></div><div class="fcard-eq"><span class="tex-display" data-tex="E = \frac{\sigma}{\varepsilon_0} = \frac{Q}{A\varepsilon_0},\qquad \Delta V = Ed"></span></div><p class="fcard-note">The field is uniform, so the potential difference is simply the field times the separation.</p></div>
-<div class="fcard" id="f-capacitors-in-parallel-68"><div class="fcard-top"><h4>Capacitors in parallel</h4><a class="src" href="#p68">p.68</a></div><div class="fcard-eq"><span class="tex-display" data-tex="C_{eq} = C_1 + C_2 + C_3 + \cdots"></span></div><p class="fcard-note">Same potential difference across each; the charges add. For parallel, find ΔV first and then calculate Q.</p></div>
-<div class="fcard" id="f-capacitors-in-series-70"><div class="fcard-top"><h4>Capacitors in series</h4><a class="src" href="#p70">p.70</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\frac{1}{C_{eq}} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \cdots"></span></div><p class="fcard-note">Same charge on each; the potential differences add. For series, find Q first and then calculate ΔV.</p></div>
-<div class="fcard" id="f-energy-stored-in-a-capacitor-77"><div class="fcard-top"><h4>Energy stored in a capacitor</h4><a class="src" href="#p77">p.77</a></div><div class="fcard-eq"><span class="tex-display" data-tex="U = \frac{Q^2}{2C} = \tfrac{1}{2}Q\Delta V = \tfrac{1}{2}C(\Delta V)^2"></span></div><p class="fcard-note">The ½ is there because the potential rises from zero to ΔV as the capacitor charges, so the average is ΔV/2.</p></div>
+<div class="fcard" id="f-abeer-3-58-definition-of-capa"><div class="fcard-top"><h4>Definition of capacitance</h4><a class="src" href="#p58">p.58</a></div><div class="fcard-eq"><span class="tex-display" data-tex="C = \frac{Q}{\Delta V}"></span></div><p class="fcard-note">The charge on either plate divided by the potential difference between them. Unit: the farad, 1 F = 1 C/V.</p></div>
+<div class="fcard" id="f-abeer-3-62-capacitance-of-a-p"><div class="fcard-top"><h4>Capacitance of a parallel-plate capacitor</h4><a class="src" href="#p62">p.62</a></div><div class="fcard-eq"><span class="tex-display" data-tex="C = \frac{\varepsilon_0 A}{d}"></span></div><p class="fcard-note">Depends only on the geometry (area A, separation d) and the medium between the plates — not on the charge or the voltage.</p></div>
+<div class="fcard" id="f-abeer-3-62-field-between-para"><div class="fcard-top"><h4>Field between parallel plates</h4><a class="src" href="#p62">p.62</a></div><div class="fcard-eq"><span class="tex-display" data-tex="E = \frac{\sigma}{\varepsilon_0} = \frac{Q}{A\varepsilon_0},\qquad \Delta V = Ed"></span></div><p class="fcard-note">The field is uniform, so the potential difference is simply the field times the separation.</p></div>
+<div class="fcard" id="f-abeer-3-68-capacitors-in-para"><div class="fcard-top"><h4>Capacitors in parallel</h4><a class="src" href="#p68">p.68</a></div><div class="fcard-eq"><span class="tex-display" data-tex="C_{eq} = C_1 + C_2 + C_3 + \cdots"></span></div><p class="fcard-note">Same potential difference across each; the charges add. For parallel, find ΔV first and then calculate Q.</p></div>
+<div class="fcard" id="f-abeer-3-70-capacitors-in-seri"><div class="fcard-top"><h4>Capacitors in series</h4><a class="src" href="#p70">p.70</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\frac{1}{C_{eq}} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \cdots"></span></div><p class="fcard-note">Same charge on each; the potential differences add. For series, find Q first and then calculate ΔV.</p></div>
+<div class="fcard" id="f-abeer-3-77-energy-stored-in-a"><div class="fcard-top"><h4>Energy stored in a capacitor</h4><a class="src" href="#p77">p.77</a></div><div class="fcard-eq"><span class="tex-display" data-tex="U = \frac{Q^2}{2C} = \tfrac{1}{2}Q\Delta V = \tfrac{1}{2}C(\Delta V)^2"></span></div><p class="fcard-note">The ½ is there because the potential rises from zero to ΔV as the capacitor charges, so the average is ΔV/2.</p></div>
 </div></section>
 <section id="questions" class="sec">
 <p class="sec-label"><span>03</span> Practice</p>
