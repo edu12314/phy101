@@ -1,247 +1,39 @@
 <!doctype html>
-<html lang="en" data-depth="1">
+<html lang="ar" dir="rtl" data-depth="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lecture 2 · Gauss&#x27;s Law &amp; Electric Potential — PHY 101</title>
-<meta name="description" content="Gauss&#x27;s Law &amp; Electric Potential (General Physics II, Dr Abeer Abdullah). 16 slides as searchable text, with formulas, questions and flashcards.">
-<meta name="theme-color" content="#f7f4ee">
-<link rel="manifest" href="../manifest.webmanifest">
+<title>Gauss&#x27;s Law &amp; Electric Potential — PHY 101</title>
+<meta name="theme-color" content="#08090c">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/fonts.css">
-<link rel="stylesheet" href="../assets/katex/katex.min.css">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/video.css">
 </head>
-<body data-page="Lecture 2 · Gauss&#x27;s Law &amp; Electric Potential — PHY 101">
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="top">
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><b>PHY 101</b><span>Physics</span></a>
+  <div class="meta">د. عبير عبدالله</div>
+</div></header>
+<main>
   <div class="wrap">
-    <a class="brand" href="../index.html"><span class="brand-mark">PHY</span><span class="brand-num">101</span></a>
-    <nav class="topnav">
-      <a href="../index.html" class="on">Lectures</a>
-      <a href="../formulas.html">Formulas</a>
-      <a href="../flashcards.html">Flashcards</a>
-      <a href="../search.html">Search</a>
-    </nav>
-    <button class="iconbtn searchbtn" data-goto="../search.html" aria-label="Search">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-    </button>
-  </div>
-</header>
-
-<main id="main" class="lecture">
-<div class="lec-head">
-  <div class="wrap narrow">
-    <p class="kicker"><a href="../index.html#abeer">General Physics II</a> · Dr Abeer Abdullah</p>
-    <h1>Gauss&#x27;s Law &amp; Electric Potential</h1>
-    <p class="lec-meta">
-      <span class="pill">Lecture 2</span>
-      <span class="dot">·</span> <span>16 slides</span>
-      <span class="dot">·</span> <span>PDF pp. 41–56</span>
-      <span class="dot">·</span> <span>7 formulas</span>
-      <span class="dot">·</span> <span>5 questions</span>
-      <span class="dot">·</span> <span>6 cards</span>
-    </p>
-    <div class="lec-actions">
-      <button class="btn done-toggle" data-lec="abeer-2">Mark as done</button>
-      <a class="btn ghost" href="#watch">Watch</a>
-      <a class="btn ghost" href="#slides">Jump to slides</a>
-      <span class="lec-progress" data-for="abeer-2"><span class="bar"><span class="fill"></span></span><span class="lec-progress-txt">not started</span></span>
+    <div class="lhero">
+      <div class="crumb"><a href="../index.html">المحاضرات</a> · المحاضرة ٢</div>
+      <h1>Gauss&#x27;s Law &amp; Electric Potential</h1>
+      <div class="sub"><span>4:16</span><span>شرح كامل</span><span>عربي مصري · مصطلحات إنجليزي</span></div>
     </div>
+    <div class="player">
+      <video controls playsinline preload="metadata" poster="../assets/posters/abeer-2.jpg">
+        <source src="../assets/video/full/abeer-2.mp4" type="video/mp4">
+      </video>
+    </div>
+    <nav class="pfoot">
+      <a href="abeer-1.html">→ المحاضرة السابقة</a>
+      <a href="abeer-3.html">المحاضرة التالية ←</a>
+    </nav>
   </div>
-</div>
-<div class="wrap"><div class="lec-banner"><div class="ban-imgs">
-<img src="../assets/slides/abeer/p45.jpg" alt="Slide 45" decoding="async">
-<img src="../assets/slides/abeer/p49.jpg" alt="Slide 49" decoding="async">
-<img src="../assets/slides/abeer/p54.jpg" alt="Slide 54" decoding="async">
-</div></div></div>
-<div class="wrap narrow"><section id="watch" class="sec">
-<p class="sec-label"><span>▶</span> Watch</p>
-<p class="sec-note">Narrated walkthrough of this lecture, 3 parts. The slides advance with the voice.</p>
-<div class="videos">
-<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/abeer-2-part1.mp4"></video><figcaption><b>Part 1</b> · Gauss&#x27;s law</figcaption></figure>
-<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/abeer-2-part2.mp4"></video><figcaption><b>Part 2</b> · Electric potential and equipotentials</figcaption></figure>
-<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/abeer-2-part3.mp4"></video><figcaption><b>Part 3</b> · Potential worked examples</figcaption></figure>
-</div></section></div>
-<div class="wrap narrow">
-<section id="walkthrough" class="sec">
-<p class="sec-label"><span>01</span> Walkthrough</p>
-<div class="prose">
-<p>This is the shortest lecture in the deck and it does one job: it takes the flux idea from the end of Lecture 1 and turns it into a law. It also introduces electric potential, which is the quantity the rest of the electricity half is written in.</p>
-<p>Gauss&#x27;s law is reached by a clean argument. Put a positive point charge q at the centre of a sphere of radius r. The field on the surface has magnitude E = k q/r² and points radially outward, so it is perpendicular to the surface at every point. The flux is therefore E times the whole area of the sphere, and since the area is 4πr², the flux comes out as 4πkq. Because k = 1/(4πε₀), that is exactly q/ε₀. The result is worth pausing on: the flux depends on the charge inside and on nothing else — not on the radius of the sphere, not on where inside the charge sits.</p>
-<p>The next slide generalises it, and this is the part that makes Gauss&#x27;s law powerful. Closed surfaces of various shapes can surround the charge, and only one of them is spherical, yet the net flux through any closed surface surrounding q is still q/ε₀. The shape of the surface does not matter. That is why the law is written with a closed-surface integral, and why it is useful in the opposite direction from the way it was derived: when the symmetry of the situation lets you pull E out of the integral, you get the field without integrating Coulomb&#x27;s law charge by charge.</p>
-<p>Electric potential is then defined in a way that is easy to misread. The potential at a point P a distance r₁₂ from a point charge q₂ is the work done to move a unit positive charge from infinity to P, and V is taken as zero at infinity. That definition gives V = k q/r for the potential due to a point charge at a distance r. The sign follows the charge: positive for a positive charge, negative for a negative one. The equipotential surfaces are spheres centred on the charge, and because every point on one of those spheres has the same potential, the potential difference between any two points on the same surface is zero.</p>
-<p>For several charges the potential adds algebraically, as a plain sum of numbers rather than as a vector sum — which is one of the reasons potential is easier to work with than field. The lecture then shows where the potential comes from formally, V_B − V_A = −∫E·ds, and evaluates it for a point charge to get V_B − V_A = k q(1/r_B − 1/r_A). The two-charge potential energy follows the same way: the potential is due to the source charge, and multiplying by the test charge gives the potential energy of the pair.</p>
-<p>The three examples are all standard and worth working through in order. Electrons in a dental x-ray beam reach 1.4 × 10⁸ m/s, so the potential difference that produced them follows from the work done on them, qΔV, going into their kinetic energy. Two charges at the origin and at (0, 3.0) m give a total potential at (4.0, 0) m by adding k q₁/r₁ and k q₂/r₂ as plain numbers, which gives −6.29 × 10³ V — note that the distances are 4.00 m and 5.00 m, and that the negative charge pulls the sum negative. And a 12 V battery across plates 0.3 cm apart produces a uniform field of E = ΔV/d = 4.0 × 10³ V/m, which is the relation between potential and field that every parallel-plate problem uses.</p>
-</div></section>
-<section id="formulas" class="sec">
-<p class="sec-label"><span>02</span> Formulas in this lecture</p>
-<div class="fgrid">
-<div class="fcard" id="f-abeer-2-42-field-of-a-point-c"><div class="fcard-top"><h4>Field of a point charge (for Gauss&#x27;s law)</h4><a class="src" href="#p42">p.42</a></div><div class="fcard-eq"><span class="tex-display" data-tex="E = k_e\frac{q}{r^2}"></span></div><p class="fcard-note">On a sphere centred on the charge, the field is perpendicular to the surface at every point — which is what makes the flux integral simple.</p></div>
-<div class="fcard" id="f-abeer-2-44-gauss-s-law"><div class="fcard-top"><h4>Gauss&#x27;s law</h4><a class="src" href="#p44">p.44</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\Phi_E = \oint \vec{E}\cdot d\vec{A} = \frac{q}{\varepsilon_0}"></span></div><p class="fcard-note">The net flux through any closed surface depends only on the charge enclosed, not on the size or shape of the surface.</p></div>
-<div class="fcard" id="f-abeer-2-43-flux-through-a-sph"><div class="fcard-top"><h4>Flux through a sphere</h4><a class="src" href="#p43">p.43</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\Phi_E = 4\pi k_e q = \frac{q}{\varepsilon_0}"></span></div><p class="fcard-note">From E = kq/r² times the sphere&#x27;s area 4πr².</p></div>
-<div class="fcard" id="f-abeer-2-48-electric-potential"><div class="fcard-top"><h4>Electric potential of a point charge</h4><a class="src" href="#p48">p.48</a></div><div class="fcard-eq"><span class="tex-display" data-tex="V = k_e\frac{q}{r}"></span></div><p class="fcard-note">The work per unit positive charge to bring it from infinity, with V = 0 at r = ∞. Positive for a positive charge, negative for a negative one.</p></div>
-<div class="fcard" id="f-abeer-2-51-potential-differen"><div class="fcard-top"><h4>Potential difference from the field</h4><a class="src" href="#p51">p.51</a></div><div class="fcard-eq"><span class="tex-display" data-tex="V_B - V_A = -\int_A^B \vec{E}\cdot d\vec{s}"></span></div><p class="fcard-note">The formal definition. For a point charge it evaluates to kq(1/r_B − 1/r_A).</p></div>
-<div class="fcard" id="f-abeer-2-49-potential-of-sever"><div class="fcard-top"><h4>Potential of several charges</h4><a class="src" href="#p49">p.49</a></div><div class="fcard-eq"><span class="tex-display" data-tex="V = k_e \sum_i \frac{q_i}{r_i}"></span></div><p class="fcard-note">Potentials add as plain algebraic numbers, not as vectors — one reason potential is easier to use than field.</p></div>
-<div class="fcard" id="f-abeer-2-56-uniform-field-betw"><div class="fcard-top"><h4>Uniform field between parallel plates</h4><a class="src" href="#p56">p.56</a></div><div class="fcard-eq"><span class="tex-display" data-tex="E = \frac{V_B - V_A}{d}"></span></div><p class="fcard-note">Example: 12 V across 0.30 cm gives E = 4.0 × 10³ V/m.</p></div>
-</div></section>
-<section id="questions" class="sec">
-<p class="sec-label"><span>03</span> Practice</p>
-<p class="sec-note">Answer first, then tap. Each question comes from this lecture's own slides, and the answer links back to the slide.</p>
-<div class="qlist">
-<div class="qcard"><div class="qcard-q"><span class="qnum">1</span><div>Why is the flux through a sphere of radius r around a point charge q equal to q/ε₀, independent of r?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>Because the field falls as 1/r² while the area grows as r². E = kq/r² and A = 4πr², so Φ = EA = 4πkq = q/ε₀ — the r cancels completely.</p><a class="src" href="#p43">slide p.43</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">2</span><div>A charge sits inside a closed surface of irregular shape. What is the net flux through the surface?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>q/ε₀ — the same as through a sphere. The net flux through any closed surface surrounding the charge depends only on the charge enclosed, and is independent of the shape of the surface.</p><a class="src" href="#p44">slide p.44</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">3</span><div>A charge q₁ = 2.0 µC is at the origin and q₂ = −6.0 µC is at (0, 3.0) m. Find the total potential at P = (4.0, 0) m.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>−6.29 × 10³ V. The distances are r₁ = 4.00 m and r₂ = √(4.00² + 3.00²) = 5.00 m, so V_P = k(q₁/r₁ + q₂/r₂) = 8.988 × 10⁹ (2.00 × 10⁻⁶/4.00 − 6.00 × 10⁻⁶/5.00) = −6.29 × 10³ V.</p><a class="src" href="#p55">slide p.55</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">4</span><div>A 12 V battery is connected across two parallel plates 0.30 cm apart. Find the magnitude of the uniform field between them.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>4.0 × 10³ V/m. E = ΔV/d = 12/(0.30 × 10⁻²) = 4.0 × 10³ V/m.</p><a class="src" href="#p56">slide p.56</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">5</span><div>Two points lie on the same equipotential surface. What is the potential difference between them, and how much work does the field do moving a charge between them?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>The potential difference is zero, because that is what defines an equipotential surface. No work is done by the field in moving a charge between two points at the same potential.</p><a class="src" href="#p50">slide p.50</a></div></div>
-</div></section>
-<section id="flashcards" class="sec">
-<p class="sec-label"><span>04</span> Flashcards</p>
-<p class="sec-note">Tap a card to flip it.</p>
-<div class="flashes">
-<button class="flash" data-i="0" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Gauss&#x27;s law</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The net electric flux through any closed surface equals the enclosed charge divided by ε₀: ∮E·dA = q/ε₀.</span><span class="hint">slide p.44</span></span></span></span></button>
-<button class="flash" data-i="1" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Gaussian surface</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">Any closed surface used to apply Gauss&#x27;s law. The net flux through it depends only on the charge inside, not on its shape.</span><span class="hint">slide p.44</span></span></span></span></button>
-<button class="flash" data-i="2" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Electric potential</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">The work per unit positive charge needed to bring a charge from infinity to that point, with V = 0 at infinity. For a point charge, V = kq/r.</span><span class="hint">slide p.47</span></span></span></span></button>
-<button class="flash" data-i="3" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Equipotential surface</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A surface on which every point has the same potential. For a point charge these are spheres centred on the charge; the potential difference between two points on one is zero.</span><span class="hint">slide p.50</span></span></span></span></button>
-<button class="flash" data-i="4" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Permittivity of free space</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">ε₀ = 8.854 × 10⁻¹² C²/N m², related to the Coulomb constant by k = 1/(4πε₀).</span><span class="hint">slide p.43</span></span></span></span></button>
-<button class="flash" data-i="5" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Uniform field and potential</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">Between parallel plates, E = ΔV/d: the field is the potential difference divided by the separation.</span><span class="hint">slide p.56</span></span></span></span></button>
-</div></section>
-</div>
-<section id="slides" class="sec slides-sec">
-  <div class="wrap narrow">
-    <p class="sec-label"><span>05</span> Slides</p>
-    <p class="sec-note">Every slide from the deck, in order, as text. The number on the left is the page in the original PDF.</p>
-    <div class="slide-tools"><input id="slideFilter" type="search" placeholder="Filter this lecture's slides…" autocomplete="off" aria-label="Filter slides"></div>
-    <div class="slides" id="slideList">
-<article class="slide has-fig" id="p41" data-page="41"><a class="slide-no" href="#p41">p.41</a><div class="slide-inner"><h4 class="slide-title">General Physics II</h4><pre class="slide-body">  Prof. Dr. Abeer Abdullah
-  abeerh@sci.cu.edu.eg
-
-  Lecture 2
-Reference:
-Raymond A. Serway, John W. Jewett - Physics for Scientists and Engineers with Modern Physics-Cengage Learning (2018), 10th edition</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p41.jpg" alt="Slide 41 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p42" data-page="42"><a class="slide-no" href="#p42">p.42</a><div class="slide-inner"><h4 class="slide-title">Gauss’s Law</h4><pre class="slide-body">• A positive point charge, q, is
-located at the center of a sphere of
-radius r.
-
-• The magnitude of the electric
-field everywhere on the surface of
-the sphere is
-  E = ke q / r2</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p42.jpg" alt="Slide 42 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p43" data-page="43"><a class="slide-no" href="#p43">p.43</a><div class="slide-inner"><h4 class="slide-title">Gauss’s Law</h4><pre class="slide-body">• The field lines are directed radially outward and are perpendicular to the
-surface at every point.
-
-• This will be the net flux through the Gaussian surface, the sphere of radius r.
-
-  ΦE = ∫ E ⋅ dA = E ∫ dA
-
-• We know E = ke q/r2 and Asphere = 4πr2,
-  q
-  Φ E = 4πkeq =
-  εo</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p43.jpg" alt="Slide 43 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p44" data-page="44"><a class="slide-no" href="#p44">p.44</a><div class="slide-inner"><h4 class="slide-title">Gaussian Surface</h4><pre class="slide-body">• Closed surfaces of various shapes can surround the
-
-charge.
-
-• Only S1 is spherical.
-
-• Verifies the net flux through any closed surface
-surrounding a point charge q is given by q/eo and is
-independent of the shape of the surface.
-
-  q
-  Φ E = 4πkeq =
-  εo</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p44.jpg" alt="Slide 44 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p45" data-page="45"><a class="slide-no" href="#p45">p.45</a><div class="slide-inner"><h4 class="slide-title">Gaussian Surface</h4></div><figure class="slide-fig"><img src="../assets/slides/abeer/p45.jpg" alt="Slide 45 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p46" data-page="46"><a class="slide-no" href="#p46">p.46</a><div class="slide-inner"><h4 class="slide-title">Gaussian Surface</h4></div><figure class="slide-fig"><img src="../assets/slides/abeer/p46.jpg" alt="Slide 46 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p47" data-page="47"><a class="slide-no" href="#p47">p.47</a><div class="slide-inner"><h4 class="slide-title">Electric potential</h4><pre class="slide-body">The electric potential at point P at distance r12
-from a point charge q2 is defined as the work
-done to move unit positive charge from infinity to
-P. It is given by:
-
-  V=0  at  r=∞</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p47.jpg" alt="Slide 47 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p48" data-page="48"><a class="slide-no" href="#p48">p.48</a><div class="slide-inner"><h4 class="slide-title">Electric Potential Due to Point Charges</h4><pre class="slide-body">The electric potential due to point charge at any distance (r) is:
-
-  q
-  V = ke
-  r
-  VA = 0 at rA = ∞
-The equipotential surfaces are spheres with the charge at the center.
-
-Potential is +ve for +ve charge, and –ve for –ve charge.</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p48.jpg" alt="Slide 48 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p49" data-page="49"><a class="slide-no" href="#p49">p.49</a><div class="slide-inner"><h4 class="slide-title">Electric Potential Due to Point Charges</h4><pre class="slide-body">For system of several point charges, the potential at any point is the algebraic sum of all
-potential at the same point.</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p49.jpg" alt="Slide 49 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p50" data-page="50"><a class="slide-no" href="#p50">p.50</a><div class="slide-inner"><h4 class="slide-title">Equipotential Surfaces</h4><pre class="slide-body">If two points have the same potential we say they
-are in the same Equipotential surface.
-
-The potential difference between the points in the
-same equipotential surface is zero.
-  VB − VC = 0
-The potential difference between two points is the
-same as the potential difference between any other
-points in their equipotential surfaces.
-  ΔV = VB − VA = VC − VA</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p50.jpg" alt="Slide 50 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p51" data-page="51"><a class="slide-no" href="#p51">p.51</a><div class="slide-inner"><h4 class="slide-title">Electric Potential Due to Point Charges</h4><pre class="slide-body">  B
-  VB − VA = −∫ E ⋅ d s
-  A
-
-  ke q
-  E= 2 r
-  r
-We use here s for displacement and keep r for the radius.
-
-  1  1
-  VB – VA = 𝑘𝑒 q [  − ]
-  𝑟𝐵  𝑟𝐴</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p51.jpg" alt="Slide 51 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p52" data-page="52"><a class="slide-no" href="#p52">p.52</a><div class="slide-inner"><h4 class="slide-title">Potential Energy of two point charges system</h4><pre class="slide-body">Potential energy is:
-
-q is the test charge
-The potential is due to source charge (1):
-
-Then the potential energy of the two-charge system is:</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p52.jpg" alt="Slide 52 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p53" data-page="53"><a class="slide-no" href="#p53">p.53</a><div class="slide-inner"><h4 class="slide-title">Potential Energy of many point charges system</h4></div><figure class="slide-fig"><img src="../assets/slides/abeer/p53.jpg" alt="Slide 53 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p54" data-page="54"><a class="slide-no" href="#p54">p.54</a><div class="slide-inner"><h4 class="slide-title">Example</h4><pre class="slide-body">Electrons in beam of typical dental x-ray machine have speed of 1.4 × 108 m/s. Calculate the
-potential difference required to produce this beam considering the electrons start from rest.
-
-Given:
-  vi = 0  vf= 1.4 × 108 m/s  ΔV = ???</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p54.jpg" alt="Slide 54 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p55" data-page="55"><a class="slide-no" href="#p55">p.55</a><div class="slide-inner"><h4 class="slide-title">Example</h4><pre class="slide-body">As shown in the figure, a charge q1 = 2.0 μC is located at the origin and a charge q2 = −6.0 μC
-is located at (0, 3.0) m.
-(A) Find the total electric potential due to these charges at the point P, whose coordinates are
-(4.0, 0) m.
-
-   q1 q2
-  VP = ke
-   r1 r2
-
-  VP =  8.988 ×109 N ⋅- m 2 /C2
-   2.00 ×106 C −6.00 × 10−6 C
-  ×
-   4.00 m  5.00 m
-  = −6.29 × 103 V</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p55.jpg" alt="Slide 55 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p56" data-page="56"><a class="slide-no" href="#p56">p.56</a><div class="slide-inner"><h4 class="slide-title">Example</h4><pre class="slide-body">A 12-V battery is connected between two parallel plates as shown in the figure. The
-separation between the plates is d = 0.3 cm. Considering the electric field between the plates
-to be uniform, find the magnitude of the electric field between the plates.
-
-Given: ΔV = 12V  d = 0.3 cm  E =???
-
-Magnitude of E is
-
-  VB − VA  12 V
-  E=  =  −2
-  = 4.0 × 10 3
-  V/m
-  d  0.30 × 10 m</pre></div><figure class="slide-fig"><img src="../assets/slides/abeer/p56.jpg" alt="Slide 56 of Gauss&#x27;s Law &amp; Electric Potential" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-</div></div></section>
-<nav class="lec-nav"><div class="wrap narrow"><div class="lec-nav-in"><a class="navcard prev" href="abeer-1.html"><span>Previous</span><strong>Electric Force and Electric Field</strong></a><a class="navcard next" href="abeer-3.html"><span>Next</span><strong>Capacitance &amp; Capacitor Circuits</strong></a></div></div></nav>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <p>Built from Dr Ahmed's and Dr Abeer's lecture decks. Every word on this site comes from those slides; slide numbers are the original PDF pages.</p>
-    <p class="muted"><a href="../index.html">All lectures</a> · <a href="../formulas.html">Formulas</a> · <a href="../search.html">Search</a></p>
-  </div>
-</footer>
-<script src="../assets/katex/katex.min.js" defer></script>
-<script src="../assets/js/data.js" defer></script>
-<script src="../assets/js/site.js" defer></script>
-</body></html>
+<footer><div class="wrap">PHY 101 · د. عبير عبدالله</div></footer>
+
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})}</script>
+</body>
+</html>

@@ -1,200 +1,197 @@
 <!doctype html>
-<html lang="en" data-depth="0">
+<html lang="ar" dir="rtl" data-depth="0">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>PHY 101 — Physics study site</title>
-<meta name="description" content="Every lecture from Dr Ahmed and Dr Abeer as searchable text, with formulas, practice questions and flashcards.">
-<meta name="theme-color" content="#f7f4ee">
-<link rel="manifest" href="manifest.webmanifest">
+<title>PHY 101 — شرح المحاضرات</title>
+<meta name="theme-color" content="#08090c">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/katex/katex.min.css">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/video.css">
 </head>
-<body data-page="PHY 101 — Physics study site">
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="top">
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>PHY 101</b><span>Physics</span></a>
+  <div class="meta">١٤ محاضرة · شرح كامل</div>
+</div></header>
+<main>
   <div class="wrap">
-    <a class="brand" href="index.html"><span class="brand-mark">PHY</span><span class="brand-num">101</span></a>
-    <nav class="topnav">
-      <a href="index.html" class="on">Lectures</a>
-      <a href="formulas.html">Formulas</a>
-      <a href="flashcards.html">Flashcards</a>
-      <a href="search.html">Search</a>
-    </nav>
-    <button class="iconbtn searchbtn" data-goto="search.html" aria-label="Search">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-    </button>
-  </div>
-</header>
-
-<main id="main">
-<section class="hero">
-  <div class="wrap">
-    <p class="kicker">PHY 101 · first year · Cairo University</p>
-    <h1>Every slide, searchable.<br><em>Nothing to memorise blind.</em></h1>
-    <p class="lede">Both lecture decks — Dr Ahmed's and Dr Abeer's — turned into text you can search, with a written walkthrough of each lecture, its formulas linked to the slide they came from, practice questions and flashcards.</p>
-    <div class="hero-actions">
-      <a class="btn primary" href="search.html"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg> Search 414 slides</a>
-      <a class="btn ghost" id="continueBtn" href="lecture/ahmed-1.html">Start with Lecture 1</a>
+    <div class="hero">
+      <h1>كل محاضرة في فيديو واحد</h1>
+      <p>شرح كامل بصوت عربي، والمصطلحات إنجليزي. ١٤ محاضرة، ١ ساعة و٤٦ دقيقة.</p>
     </div>
-    <dl class="stats">
-      <div><dt>414</dt><dd>slides as text</dd></div>
-      <div><dt>14</dt><dd>lectures</dd></div>
-      <div><dt>135</dt><dd>formulas</dd></div>
-      <div><dt>102</dt><dd>questions</dd></div>
-      <div><dt>131</dt><dd>flashcards</dd></div>
-    </dl>
-  </div>
-</section>
-<section class="band">
-  <div class="wrap progress-band">
-    <div class="pb-left"><p class="sec-label"><span>◆</span> Your progress</p>
-      <p class="pb-big"><span id="doneCount">0</span> <span class="muted">of 13 lectures done</span></p></div>
-    <div class="pb-right"><div class="bar big"><span class="fill" id="overallFill"></span></div>
-      <p class="pb-sub" id="overallTxt">Nothing marked yet. Tick a lecture when you have been through it.</p></div>
-  </div>
-</section>
-<section class="track" id="ahmed">
-  <div class="wrap">
-    <div class="track-head tone-a">
-      <div><p class="kicker">General Physics I</p><h2>Dr Ahmed Kamel</h2>
-      <p class="track-blurb">Units and vectors through mechanics, momentum, elasticity, fluids and the first law of thermodynamics.</p></div>
-      <p class="track-count">7 lectures<br><span>187 slides</span></p>
+  <section class="course">
+    <div class="sechead">
+      <h2>د. أحمد كامل</h2><span class="sub">General Physics I</span><span class="rule"></span>
     </div>
-    <div class="lcards">
-<a class="lcard tone-a" href="lecture/ahmed-1.html" data-lec="ahmed-1">
-  <div class="lcard-thumb"><img src="assets/slides/ahmed/p9.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">01</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Units, Dimensions, Vectors &amp; Motion in One Dimension</h3>
-  <p class="lcard-meta">23 slides · 9 formulas · 6 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-a" href="lecture/ahmed-2.html" data-lec="ahmed-2">
-  <div class="lcard-thumb"><img src="assets/slides/ahmed/p39.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">02</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Motion in 1-D and the Concept of Force</h3>
-  <p class="lcard-meta">33 slides · 14 formulas · 7 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-a" href="lecture/ahmed-3.html" data-lec="ahmed-3">
-  <div class="lcard-thumb"><img src="assets/slides/ahmed/p58.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">03</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Newton&#x27;s Laws, Forces &amp; Circular Motion</h3>
-  <p class="lcard-meta">34 slides · 15 formulas · 7 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-a" href="lecture/ahmed-4.html" data-lec="ahmed-4">
-  <div class="lcard-thumb"><img src="assets/slides/ahmed/p123.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">04</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Work, Energy, Power &amp; Momentum</h3>
-  <p class="lcard-meta">43 slides · 15 formulas · 8 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-a" href="lecture/ahmed-5.html" data-lec="ahmed-5">
-  <div class="lcard-thumb"><img src="assets/slides/ahmed/p141.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">05</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Elasticity, Fluids &amp; Heat</h3>
-  <p class="lcard-meta">22 slides · 9 formulas · 6 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-a" href="lecture/ahmed-6.html" data-lec="ahmed-6">
-  <div class="lcard-thumb"><img src="assets/slides/ahmed/p159.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">06</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>The First Law of Thermodynamics</h3>
-  <p class="lcard-meta">11 slides · 6 formulas · 6 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-a" href="lecture/ahmed-r.html" data-lec="ahmed-r">
-  <div class="lcard-thumb"><img src="assets/slides/ahmed/p183.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">07</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Revision &amp; Problem Set</h3>
-  <p class="lcard-meta">21 slides · 4 formulas · 9 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-</div></div></section>
-<section class="track" id="abeer">
-  <div class="wrap">
-    <div class="track-head tone-b">
-      <div><p class="kicker">General Physics II</p><h2>Dr Abeer Abdullah</h2>
-      <p class="track-blurb">Electric fields and potential, capacitors, DC circuits, magnetism, oscillations, waves and optics.</p></div>
-      <p class="track-count">7 lectures<br><span>227 slides</span></p>
+    <div class="grid">
+      <a class="card" href="lecture/ahmed-1.html">
+        <div class="thumb">
+          <img src="assets/posters/ahmed-1.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">9:14</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ١</div>
+          <h3 class="ctitle">Units, Dimensions, Vectors &amp; Motion in One Dimension</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/ahmed-2.html">
+        <div class="thumb">
+          <img src="assets/posters/ahmed-2.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">9:36</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٢</div>
+          <h3 class="ctitle">Motion in 1-D and the Concept of Force</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/ahmed-3.html">
+        <div class="thumb">
+          <img src="assets/posters/ahmed-3.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">10:31</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٣</div>
+          <h3 class="ctitle">Newton&#x27;s Laws, Forces &amp; Circular Motion</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/ahmed-4.html">
+        <div class="thumb">
+          <img src="assets/posters/ahmed-4.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">8:46</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٤</div>
+          <h3 class="ctitle">Work, Energy, Power &amp; Momentum</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/ahmed-5.html">
+        <div class="thumb">
+          <img src="assets/posters/ahmed-5.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">6:51</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٥</div>
+          <h3 class="ctitle">Elasticity, Fluids &amp; Heat</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/ahmed-6.html">
+        <div class="thumb">
+          <img src="assets/posters/ahmed-6.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">3:45</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٦</div>
+          <h3 class="ctitle">The First Law of Thermodynamics</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/ahmed-r.html">
+        <div class="thumb">
+          <img src="assets/posters/ahmed-r.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">5:37</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٧</div>
+          <h3 class="ctitle">Revision &amp; Problem Set</h3>
+        </div>
+      </a>
     </div>
-    <div class="lcards">
-<a class="lcard tone-b" href="lecture/abeer-1.html" data-lec="abeer-1">
-  <div class="lcard-thumb"><img src="assets/slides/abeer/p14.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">01</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Electric Force and Electric Field</h3>
-  <p class="lcard-meta">38 slides · 10 formulas · 7 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-b" href="lecture/abeer-2.html" data-lec="abeer-2">
-  <div class="lcard-thumb"><img src="assets/slides/abeer/p46.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">02</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Gauss&#x27;s Law &amp; Electric Potential</h3>
-  <p class="lcard-meta">16 slides · 7 formulas · 5 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-b" href="lecture/abeer-3.html" data-lec="abeer-3">
-  <div class="lcard-thumb"><img src="assets/slides/abeer/p76.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">03</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Capacitance &amp; Capacitor Circuits</h3>
-  <p class="lcard-meta">33 slides · 6 formulas · 9 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-b" href="lecture/abeer-4.html" data-lec="abeer-4">
-  <div class="lcard-thumb"><img src="assets/slides/abeer/p122.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">04</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Electric Current, Resistance &amp; DC Circuits</h3>
-  <p class="lcard-meta">42 slides · 12 formulas · 8 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-b" href="lecture/abeer-5.html" data-lec="abeer-5">
-  <div class="lcard-thumb"><img src="assets/slides/abeer/p163.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">05</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Magnetic Fields and Forces</h3>
-  <p class="lcard-meta">37 slides · 8 formulas · 8 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-b" href="lecture/abeer-6.html" data-lec="abeer-6">
-  <div class="lcard-thumb"><img src="assets/slides/abeer/p180.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">06</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Oscillations, Waves &amp; Sound</h3>
-  <p class="lcard-meta">35 slides · 13 formulas · 8 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-<a class="lcard tone-b" href="lecture/abeer-7.html" data-lec="abeer-7">
-  <div class="lcard-thumb"><img src="assets/slides/abeer/p208.jpg" alt="" loading="lazy" decoding="async"></div>
-  <div class="lcard-top"><span class="lcard-num">07</span>
-    <span class="lcard-prog" aria-hidden="true"><span class="lcard-bar"><span class="fill"></span></span></span></div>
-  <h3>Wave Optics</h3>
-  <p class="lcard-meta">26 slides · 7 formulas · 8 questions</p>
-  <span class="lcard-cta">Open lecture <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-</a>
-</div></div></section>
+  </section>
+  <section class="course">
+    <div class="sechead">
+      <h2>د. عبير عبدالله</h2><span class="sub">General Physics II</span><span class="rule"></span>
+    </div>
+    <div class="grid">
+      <a class="card" href="lecture/abeer-1.html">
+        <div class="thumb">
+          <img src="assets/posters/abeer-1.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">8:50</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ١</div>
+          <h3 class="ctitle">Electric Force and Electric Field</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/abeer-2.html">
+        <div class="thumb">
+          <img src="assets/posters/abeer-2.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">4:16</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٢</div>
+          <h3 class="ctitle">Gauss&#x27;s Law &amp; Electric Potential</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/abeer-3.html">
+        <div class="thumb">
+          <img src="assets/posters/abeer-3.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">6:21</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٣</div>
+          <h3 class="ctitle">Capacitance &amp; Capacitor Circuits</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/abeer-4.html">
+        <div class="thumb">
+          <img src="assets/posters/abeer-4.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">8:25</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٤</div>
+          <h3 class="ctitle">Electric Current, Resistance &amp; DC Circuits</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/abeer-5.html">
+        <div class="thumb">
+          <img src="assets/posters/abeer-5.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">7:19</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٥</div>
+          <h3 class="ctitle">Magnetic Fields and Forces</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/abeer-6.html">
+        <div class="thumb">
+          <img src="assets/posters/abeer-6.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">8:50</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٦</div>
+          <h3 class="ctitle">Oscillations, Waves &amp; Sound</h3>
+        </div>
+      </a>
+      <a class="card" href="lecture/abeer-7.html">
+        <div class="thumb">
+          <img src="assets/posters/abeer-7.jpg" alt="" loading="lazy" width="1280" height="720">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></i></span>
+          <span class="time">7:27</span>
+        </div>
+        <div class="cbody">
+          <div class="cnum">المحاضرة ٧</div>
+          <h3 class="ctitle">Wave Optics</h3>
+        </div>
+      </a>
+    </div>
+  </section>
+  </div>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <p>Built from Dr Ahmed's and Dr Abeer's lecture decks. Every word on this site comes from those slides; slide numbers are the original PDF pages.</p>
-    <p class="muted"><a href="index.html">All lectures</a> · <a href="formulas.html">Formulas</a> · <a href="search.html">Search</a></p>
-  </div>
-</footer>
-<script src="assets/katex/katex.min.js" defer></script>
-<script src="assets/js/data.js" defer></script>
-<script src="assets/js/site.js" defer></script>
-</body></html>
+<footer><div class="wrap">PHY 101 · first year · Cairo University</div></footer>
+
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
+</body>
+</html>

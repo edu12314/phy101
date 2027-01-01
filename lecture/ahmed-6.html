@@ -1,178 +1,39 @@
 <!doctype html>
-<html lang="en" data-depth="1">
+<html lang="ar" dir="rtl" data-depth="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lecture 6 · The First Law of Thermodynamics — PHY 101</title>
-<meta name="description" content="The First Law of Thermodynamics (General Physics I, Dr Ahmed Kamel). 11 slides as searchable text, with formulas, questions and flashcards.">
-<meta name="theme-color" content="#f7f4ee">
-<link rel="manifest" href="../manifest.webmanifest">
+<title>The First Law of Thermodynamics — PHY 101</title>
+<meta name="theme-color" content="#08090c">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/fonts.css">
-<link rel="stylesheet" href="../assets/katex/katex.min.css">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/video.css">
 </head>
-<body data-page="Lecture 6 · The First Law of Thermodynamics — PHY 101">
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="top">
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><b>PHY 101</b><span>Physics</span></a>
+  <div class="meta">د. أحمد كامل</div>
+</div></header>
+<main>
   <div class="wrap">
-    <a class="brand" href="../index.html"><span class="brand-mark">PHY</span><span class="brand-num">101</span></a>
-    <nav class="topnav">
-      <a href="../index.html" class="on">Lectures</a>
-      <a href="../formulas.html">Formulas</a>
-      <a href="../flashcards.html">Flashcards</a>
-      <a href="../search.html">Search</a>
-    </nav>
-    <button class="iconbtn searchbtn" data-goto="../search.html" aria-label="Search">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-    </button>
-  </div>
-</header>
-
-<main id="main" class="lecture">
-<div class="lec-head">
-  <div class="wrap narrow">
-    <p class="kicker"><a href="../index.html#ahmed">General Physics I</a> · Dr Ahmed Kamel</p>
-    <h1>The First Law of Thermodynamics</h1>
-    <p class="lec-meta">
-      <span class="pill">Lecture 6</span>
-      <span class="dot">·</span> <span>11 slides</span>
-      <span class="dot">·</span> <span>PDF pp. 156–166</span>
-      <span class="dot">·</span> <span>6 formulas</span>
-      <span class="dot">·</span> <span>6 questions</span>
-      <span class="dot">·</span> <span>7 cards</span>
-    </p>
-    <div class="lec-actions">
-      <button class="btn done-toggle" data-lec="ahmed-6">Mark as done</button>
-      <a class="btn ghost" href="#watch">Watch</a>
-      <a class="btn ghost" href="#slides">Jump to slides</a>
-      <span class="lec-progress" data-for="ahmed-6"><span class="bar"><span class="fill"></span></span><span class="lec-progress-txt">not started</span></span>
+    <div class="lhero">
+      <div class="crumb"><a href="../index.html">المحاضرات</a> · المحاضرة ٦</div>
+      <h1>The First Law of Thermodynamics</h1>
+      <div class="sub"><span>3:45</span><span>شرح كامل</span><span>عربي مصري · مصطلحات إنجليزي</span></div>
     </div>
+    <div class="player">
+      <video controls playsinline preload="metadata" poster="../assets/posters/ahmed-6.jpg">
+        <source src="../assets/video/full/ahmed-6.mp4" type="video/mp4">
+      </video>
+    </div>
+    <nav class="pfoot">
+      <a href="ahmed-5.html">→ المحاضرة السابقة</a>
+      <a href="ahmed-r.html">المحاضرة التالية ←</a>
+    </nav>
   </div>
-</div>
-<div class="wrap"><div class="lec-banner"><div class="ban-imgs">
-<img src="../assets/slides/ahmed/p159.jpg" alt="Slide 159" decoding="async">
-<img src="../assets/slides/ahmed/p163.jpg" alt="Slide 163" decoding="async">
-<img src="../assets/slides/ahmed/p165.jpg" alt="Slide 165" decoding="async">
-</div></div></div>
-<div class="wrap narrow"><section id="watch" class="sec">
-<p class="sec-label"><span>▶</span> Watch</p>
-<p class="sec-note">Narrated walkthrough of this lecture, 2 parts. The slides advance with the voice.</p>
-<div class="videos">
-<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/ahmed-6-part1.mp4"></video><figcaption><b>Part 1</b> · The first law of thermodynamics</figcaption></figure>
-<figure class="vcard"><video controls preload="metadata" playsinline src="../assets/video/ahmed-6-part2.mp4"></video><figcaption><b>Part 2</b> · Isobaric, isometric, isothermal and cyclic processes</figcaption></figure>
-</div></section></div>
-<div class="wrap narrow">
-<section id="walkthrough" class="sec">
-<p class="sec-label"><span>01</span> Walkthrough</p>
-<div class="prose">
-<p>This is the shortest lecture in Dr Ahmed&#x27;s half, and it is deliberately narrow: the first law of thermodynamics, then the four processes that the first law is applied to. It opens where Lecture 5 left off, with the low-pressure experiments that lead to absolute zero — 0 K at −273.15 °C, the temperature at which the molecules have zero kinetic energy — because the first law needs a temperature scale with a real zero to make sense.</p>
-<p>The law itself comes out of work. Mechanical work can be done on a system or by a system, and in both cases it changes the volume. The lecture&#x27;s convention is worth stating plainly because it decides every sign: the energy balance is written ΔE_int = Q_in + W, where W is the work done on the gas. Work done by the gas enters with a minus sign, because it removes energy from the system. With that convention the first law is a single accounting statement: the change in internal energy equals the heat added plus the work done on the gas.</p>
-<p>Examples 6.1 to 6.3 are three one-line applications of that statement, and they are chosen to walk through the signs. A system gains 80 J of heat and does 30 J of work: ΔE_int = 80 − 30 = 50 J. A system loses 120 J of heat and its internal energy falls by 70 J: −70 = −120 + W, so W = +50 J, done on the system. A system does 30 J of work and its internal energy rises by 90 J: 90 = Q_in − 30, so Q_in = 120 J and the system gained that heat. Nothing else happens in these examples — the whole point is to get the sign of W right.</p>
-<p>The rest of the lecture is the four named processes, and each one is a special case that kills one term in the first law. In an isobaric process the pressure is constant, so the work done is fixed by the volume change and the heat transferred is given by the specific heat at constant pressure. In an isometric process the volume is constant, so no work is done at all and every joule of heat goes into internal energy. In an isothermal process on an ideal gas the temperature does not change, so ΔT = 0 and the internal energy does not change either — which means the heat absorbed and the work done are equal and opposite. In a cyclic process the system returns to its initial state, so the change in internal energy over the whole cycle is zero, and again the net heat equals the net work.</p>
-<p>Examples 6.4 to 6.6 then work each case with numbers. The isobaric example takes an ideal gas at 300 K expanding at 2.50 kPa from 1.00 m³ to 3.00 m³ while 12.5 kJ of heat is transferred in: the work is P ΔV = 5.0 kJ, so the internal energy rises by 12.5 − 5.0 = 7.5 kJ, and because the pressure is constant the volume ratio gives the temperature ratio, so the final temperature is 900 K. The isothermal example keeps 1.0 mol of gas at 0.0 °C while it expands from 3.0 L to 10.0 L and asks for the work, the heat and the final pressure. The cyclic example asks for the net work per cycle and the net heat added, and the answer follows from the same fact: over a complete cycle the internal energy returns to where it started.</p>
-</div></section>
-<section id="formulas" class="sec">
-<p class="sec-label"><span>02</span> Formulas in this lecture</p>
-<div class="fgrid">
-<div class="fcard" id="f-ahmed-6-161-first-law-of-therm"><div class="fcard-top"><h4>First law of thermodynamics</h4><a class="src" href="#p161">p.161</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\Delta E_{\text{int}} = Q_{\text{in}} + W"></span></div><p class="fcard-note">W is the work done on the gas, so work done by the gas enters negative. Example 6.3: 90 = Q_in + (−30) gives Q_in = 120 J.</p></div>
-<div class="fcard" id="f-ahmed-6-162-work-at-constant-p"><div class="fcard-top"><h4>Work at constant pressure</h4><a class="src" href="#p162">p.162</a></div><div class="fcard-eq"><span class="tex-display" data-tex="W_{\text{by}} = P\,\Delta V"></span></div><p class="fcard-note">The work a gas does when it expands at constant pressure — used in Example 6.4, where 2.50 kPa over 2.00 m³ gives 5.0 kJ.</p></div>
-<div class="fcard" id="f-ahmed-6-162-isobaric-process"><div class="fcard-top"><h4>Isobaric process</h4><a class="src" href="#p162">p.162</a></div><div class="fcard-eq"><span class="tex-display" data-tex="P = \text{const}:\quad W_{\text{by}} = P\Delta V,\qquad Q = n c_p \Delta T"></span></div><p class="fcard-note">Constant pressure. The heat transferred is given by the specific heat at constant pressure.</p></div>
-<div class="fcard" id="f-ahmed-6-162-isometric-process"><div class="fcard-top"><h4>Isometric process</h4><a class="src" href="#p162">p.162</a></div><div class="fcard-eq"><span class="tex-display" data-tex="V = \text{const}:\quad W = 0,\qquad Q = \Delta E_{\text{int}}"></span></div><p class="fcard-note">Constant volume. No work is done, so every joule of heat goes into internal energy.</p></div>
-<div class="fcard" id="f-ahmed-6-163-isothermal-process"><div class="fcard-top"><h4>Isothermal process</h4><a class="src" href="#p163">p.163</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\Delta T = 0:\quad \Delta E_{\text{int}} = 0,\qquad Q = -W"></span></div><p class="fcard-note">For an ideal gas at constant temperature the internal energy does not change, so the heat absorbed equals the work done by the gas.</p></div>
-<div class="fcard" id="f-ahmed-6-163-cyclic-process"><div class="fcard-top"><h4>Cyclic process</h4><a class="src" href="#p163">p.163</a></div><div class="fcard-eq"><span class="tex-display" data-tex="\Delta E_{\text{int, cycle}} = 0 \;\Rightarrow\; Q_{\text{net}} = -W_{\text{net}}"></span></div><p class="fcard-note">The initial and final states are the same, so over a full cycle the net heat equals the net work.</p></div>
-</div></section>
-<section id="questions" class="sec">
-<p class="sec-label"><span>03</span> Practice</p>
-<p class="sec-note">Answer first, then tap. Each question comes from this lecture's own slides, and the answer links back to the slide.</p>
-<div class="qlist">
-<div class="qcard"><div class="qcard-q"><span class="qnum">1</span><div>A system gains 80 J of heat and does 30 J of work. What is the change in its internal energy?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>It rises by 50 J. With ΔE_int = Q_in + W and W = −30 J for work done by the system, ΔE_int = 80 − 30 = 50 J.</p><a class="src" href="#p161">slide p.161</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">2</span><div>A system loses 120 J of heat and its internal energy decreases by 70 J. How much work is done, and on which side?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>50 J is done on the system. From ΔE_int = Q_in + W: −70 = −120 + W, so W = +50 J, and a positive W means work is done on the gas.</p><a class="src" href="#p161">slide p.161</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">3</span><div>A system does 30 J of work and its internal energy increases by 90 J. How much heat is transferred, and does the system gain or lose it?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>It gains 120 J. 90 = Q_in + (−30), so Q_in = 120 J, positive — the system absorbed that heat.</p><a class="src" href="#p161">slide p.161</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">4</span><div>An ideal gas at 300 K expands isobarically at 2.50 kPa from 1.00 m³ to 3.00 m³ while 12.5 kJ of heat is transferred to it. Find the change in internal energy and the final temperature.</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>ΔE_int = 7.5 kJ and the final temperature is 900 K. The work done by the gas is PΔV = (2.50 × 10³)(2.00) = 5.0 kJ, so ΔE_int = 12.5 − 5.0 = 7.5 kJ. At constant pressure V ∝ T, so tripling the volume triples the temperature: 3 × 300 = 900 K.</p><a class="src" href="#p164">slide p.164</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">5</span><div>1.0 mol of ideal gas is kept at 0.0 °C while it expands from 3.0 L to 10.0 L. How much work does the gas do, and how much heat is transferred?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>About 2.7 kJ of work and the same 2.7 kJ of heat flows in. Isothermal means ΔT = 0, so ΔE_int = 0 and Q = W. For an isothermal expansion W = nRT ln(V_f/V_i) = (1)(8.314)(273.15)ln(10.0/3.0) ≈ 2.7 × 10³ J.</p><a class="src" href="#p165">slide p.165</a></div></div>
-<div class="qcard"><div class="qcard-q"><span class="qnum">6</span><div>A gas goes through a complete cycle and returns to its starting state. What is the total change in internal energy, and what does that imply about the net heat and net work?</div></div><button class="reveal" aria-expanded="false">Show answer</button><div class="qcard-a" hidden><p>The total change in internal energy is zero, because internal energy depends only on the state and the initial and final states are the same. So the net heat added equals the net work done by the gas over the cycle.</p><a class="src" href="#p163">slide p.163</a></div></div>
-</div></section>
-<section id="flashcards" class="sec">
-<p class="sec-label"><span>04</span> Flashcards</p>
-<p class="sec-note">Tap a card to flip it.</p>
-<div class="flashes">
-<button class="flash" data-i="0" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">First law of thermodynamics</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">ΔE_int = Q_in + W: the change in internal energy equals the heat added plus the work done on the gas. Energy is accounted for, never created.</span><span class="hint">slide p.161</span></span></span></span></button>
-<button class="flash" data-i="1" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Internal energy change</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">Depends only on the state of the system, not on the path taken to get there — which is why it is zero over a complete cycle.</span><span class="hint">slide p.163</span></span></span></span></button>
-<button class="flash" data-i="2" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Isobaric process</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A process at constant pressure. The gas does work PΔV, and the heat transferred uses the specific heat at constant pressure.</span><span class="hint">slide p.162</span></span></span></span></button>
-<button class="flash" data-i="3" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Isometric process</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A process at constant volume. No work is done at all, so the heat transferred equals the change in internal energy.</span><span class="hint">slide p.162</span></span></span></span></button>
-<button class="flash" data-i="4" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Isothermal process</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A process at constant temperature on an ideal gas. ΔT = 0 means ΔE_int = 0, so the heat absorbed equals the work done by the gas.</span><span class="hint">slide p.163</span></span></span></span></button>
-<button class="flash" data-i="5" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Cyclic process</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">A process that returns the system to its initial state. Over one full cycle ΔE_int = 0, so the net heat equals the net work.</span><span class="hint">slide p.163</span></span></span></span></button>
-<button class="flash" data-i="6" aria-label="Flashcard"><span class="flash-in"><span class="flash-face flash-front"><span class="term">Work done by a gas</span><span class="hint">tap to flip</span></span><span class="flash-face flash-back"><span class="def">At constant pressure, W = PΔV. Work done by the gas removes energy from it, so it enters the first law with a minus sign.</span><span class="hint">slide p.159</span></span></span></span></button>
-</div></section>
-</div>
-<section id="slides" class="sec slides-sec">
-  <div class="wrap narrow">
-    <p class="sec-label"><span>05</span> Slides</p>
-    <p class="sec-note">Every slide from the deck, in order, as text. The number on the left is the page in the original PDF.</p>
-    <div class="slide-tools"><input id="slideFilter" type="search" placeholder="Filter this lecture's slides…" autocomplete="off" aria-label="Filter slides"></div>
-    <div class="slides" id="slideList">
-<article class="slide" id="p156" data-page="156"><a class="slide-no" href="#p156">p.156</a><div class="slide-inner"><h4 class="slide-title">Thermodynamics and Revision</h4><pre class="slide-body">Physics  PHY(101)
-Thermodynamics and Revision
-
-First-year students
-
-Reference: R. A. Serway &amp; J. W. Jewett, Physics for Scientists and Engineers with Modern Physics, 10th ed., Cengage (2018)</pre></div></article>
-<article class="slide" id="p157" data-page="157"><a class="slide-no" href="#p157">p.157</a><div class="slide-inner"><h4 class="slide-title">Outlines</h4><pre class="slide-body">• First law of thermodynamics
-• Applications on first law of thermodynamics
-• REVISION
-• Solving Problems.</pre></div></article>
-<article class="slide has-fig" id="p158" data-page="158"><a class="slide-no" href="#p158">p.158</a><div class="slide-inner"><h4 class="slide-title">At low pressure (low density)</h4><pre class="slide-body">These experiments lead to the concept of the absolute zero, 0 K, as the temperature at
-which molecules of the substance have zero kinetic energy. This occurs at - 273.15 C.</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p158.jpg" alt="Slide 158 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p159" data-page="159"><a class="slide-no" href="#p159">p.159</a><div class="slide-inner"><pre class="slide-body">Mechanical work can be done on or by a system causing change in volume of this system.
-The work done can be calculated from</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p159.jpg" alt="Slide 159 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p160" data-page="160"><a class="slide-no" href="#p160">p.160</a><div class="slide-inner"><h4 class="slide-title">The first law of thermodynamics:</h4></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p160.jpg" alt="Slide 160 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p161" data-page="161"><a class="slide-no" href="#p161">p.161</a><div class="slide-inner"><pre class="slide-body">Example 6.1: A system gains 80 J of heat and does 30 J of work. Calculate the change
-in internal energy
-
-Example 6.2: A system loses 120 J of heat. The internal energy decreases by 70 J.
-Calculate the work done and determine is it done on or by the system
-
-Example 6.3: A system does 30 J of work. The internal energy increases by 90 J.
-Calculate the heat energy and determine whether it gain or lose this energy
-
-  DEint = Qin + W
-  90 = Qin + (-30)
-  Qin = 120 J</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p161.jpg" alt="Slide 161 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p162" data-page="162"><a class="slide-no" href="#p162">p.162</a><div class="slide-inner"><h4 class="slide-title">Applications on the first law of thermodynamics</h4><pre class="slide-body">(1) Isobaric process: (Process at constant pressure):
-  The work done is given by
-
- The amount of heat energy transferred during the process is given by
-
-(2) Isometric process: (Process at constant volume):</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p162.jpg" alt="Slide 162 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p163" data-page="163"><a class="slide-no" href="#p163">p.163</a><div class="slide-inner"><h4 class="slide-title">(3) Isothermal process on an ideal gas: (Process at constant Temperature):</h4><pre class="slide-body">  DT= 0
-
-(4) Cyclic process: (Process in which initial and final states are the same):</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p163.jpg" alt="Slide 163 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p164" data-page="164"><a class="slide-no" href="#p164">p.164</a><div class="slide-inner"><pre class="slide-body">Example 6.4: An ideal gas initially at 300 K undergoes an isobaric expansion at
-2.50 kPa. If the volume increases from 1.00 m3 to 3.00 m3 and heat Q=12.5 kJ is
-transferred to the gas, what are (a) the change in its internal energy and (b) its
-final temperature?</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p164.jpg" alt="Slide 164 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p165" data-page="165"><a class="slide-no" href="#p165">p.165</a><div class="slide-inner"><pre class="slide-body">Example 6.5: A 1.0-mol sample of an ideal gas is kept at 0.0°C during an expansion
-from 3.0 L to 10.0 L.
-(A) How much work is done on the gas during the expansion?
-(B) How much energy transfer by heat occurs between the gas and its surroundings in
-this process?
-(C) What is the final pressure?</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p165.jpg" alt="Slide 165 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-<article class="slide has-fig" id="p166" data-page="166"><a class="slide-no" href="#p166">p.166</a><div class="slide-inner"><pre class="slide-body">Example 6.6: An ideal gas initially at Pi, Vi, and Ti is taken through a cycle as shown
-in Figure.
-(A) Find the net work done on the gas per cycle for 1.0 mol. of gas initially at 0° C.
-(B) What is the net energy added by heat to the gas per cycle?</pre></div><figure class="slide-fig"><img src="../assets/slides/ahmed/p166.jpg" alt="Slide 166 of The First Law of Thermodynamics" width="960" height="540" loading="lazy" decoding="async"></figure></article>
-</div></div></section>
-<nav class="lec-nav"><div class="wrap narrow"><div class="lec-nav-in"><a class="navcard prev" href="ahmed-5.html"><span>Previous</span><strong>Elasticity, Fluids &amp; Heat</strong></a><a class="navcard next" href="ahmed-r.html"><span>Next</span><strong>Revision &amp; Problem Set</strong></a></div></div></nav>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <p>Built from Dr Ahmed's and Dr Abeer's lecture decks. Every word on this site comes from those slides; slide numbers are the original PDF pages.</p>
-    <p class="muted"><a href="../index.html">All lectures</a> · <a href="../formulas.html">Formulas</a> · <a href="../search.html">Search</a></p>
-  </div>
-</footer>
-<script src="../assets/katex/katex.min.js" defer></script>
-<script src="../assets/js/data.js" defer></script>
-<script src="../assets/js/site.js" defer></script>
-</body></html>
+<footer><div class="wrap">PHY 101 · د. أحمد كامل</div></footer>
+
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})}</script>
+</body>
+</html>
